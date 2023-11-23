@@ -6,12 +6,6 @@
 
 [☆ 在线观看及下载](https://txsw.xyz/freedom/truth1.mp4)
 
-**◆ 四分钟短视频：法轮大法功法介绍**
-
-[☆ 在线观看及下载](https://txsw.xyz/freedom/truth2.mp4) 
-
-[☆ 超清观看及下载](https://txsw.xyz/freedom/truth3.mp4)
-
 **◆ “三阿哥”的戏剧人生**
 
    ☆ [（上） 在线观看及下载](https://txsw.xyz/freedom/XYRS_s1_e335_v1_i1-XYRS_EP335_JGY01_new_final03-video_720P.mp4)

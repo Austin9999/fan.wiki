@@ -1,6 +1,6 @@
-**◆ 法轮功创始人发表**
+**◆ 法轮大法创始人发表**
 
-[《为什么会有人类》](https://zfan9.xyz/60)
+[《为什么会有人类》](https://gj9.xyz/60)
 
 **◆ 四分钟短视频：中共炮制的“天安门自焚”原来是“摆拍”!**
 
@@ -20,18 +20,18 @@
 
 **◆ 直翻海外站点**
 
-[☆ 动态网](https://zfan9.xyz/20) 
+[☆ 动态网](https://gj9.xyz/20) 
 
-[☆ 大纪元新闻网](https://zfan9.xyz/90) 
+[☆ 大纪元新闻网](https://gj9.xyz/90) 
 
-[☆ 新唐人电视台](https://zfan9.xyz/4) 
+[☆ 新唐人电视台](https://gj9.xyz/4) 
 
-[☆ 新唐人直播](https://zfan9.xyz/28) 
+[☆ 新唐人直播](https://gj9.xyz/28) 
 
-[☆ 禁闻网](https://zfan9.xyz/3) 
+[☆ 禁闻网](https://gj9.xyz/3) 
 
-[☆ 阿波罗新闻网](https://zfan9.xyz/7) 
+[☆ 阿波罗新闻网](https://gj9.xyz/7) 
 
-[☆ 看中国新闻网](https://zfan9.xyz/54) 
+[☆ 看中国新闻网](https://gj9.xyz/54) 
 
-[☆ 干净世界](https://zfan9.xyz/1) 
+[☆ 干净世界](https://gj9.xyz/1) 

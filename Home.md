@@ -40,6 +40,8 @@
 
 [☆ 大纪元新闻网](https://gj9.xyz/90) 
 
+[☆ 希望之声](https://gj9.xyz/6) 
+
 [☆ 新唐人电视台](https://gj9.xyz/4) 
 
 [☆ 新唐人直播](https://gj9.xyz/28) 

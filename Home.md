@@ -1,26 +1,26 @@
 **◆ 法轮大法创始人发表**
 
-[《为什么会有人类》](https://fanq1.xyz/60)
+[《为什么会有人类》](https://fanq3.xyz/60)
 
 **◆ 天安门自焚事件真相《伪火》**
 
-[☆ 在线观看](https://fanq1.xyz/0)
+[☆ 在线观看](https://fanq3.xyz/0)
 
 **◆ 1989六四事件**
 
-[☆ 在线观看](https://fanq1.xyz/100)
+[☆ 在线观看](https://fanq3.xyz/100)
 
 **◆ 关于台湾的5大真相**
 
-[☆ 在线观看](https://fanq1.xyz/107)
+[☆ 在线观看](https://fanq3.xyz/107)
 
 **◆ 历史真相系列纪录片《九评》**
 
-[☆ 在线观看](https://fanq1.xyz/101)
+[☆ 在线观看](https://fanq3.xyz/101)
 
 **◆ 探秘贵州藏字石之六字天书**
 
-[☆ 在线观看](https://fanq1.xyz/106)
+[☆ 在线观看](https://fanq3.xyz/106)
 
 **◆ “三阿哥”的戏剧人生**
 
@@ -36,22 +36,22 @@
 
 **◆ 直翻海外站点**
 
-[☆ 动态网](https://fanq1.xyz/20) 
+[☆ 动态网](https://fanq3.xyz/20) 
 
-[☆ 大纪元新闻网](https://fanq1.xyz/90) 
+[☆ 大纪元新闻网](https://fanq3.xyz/90) 
 
-[☆ 希望之声](https://fanq1.xyz/6) 
+[☆ 希望之声](https://fanq3.xyz/6) 
 
-[☆ 新唐人电视台](https://fanq1.xyz/4) 
+[☆ 新唐人电视台](https://fanq3.xyz/4) 
 
-[☆ 新唐人直播](https://fanq1.xyz/28) 
+[☆ 新唐人直播](https://fanq3.xyz/28) 
 
-[☆ 禁闻网](https://fanq1.xyz/3) 
+[☆ 禁闻网](https://fanq3.xyz/3) 
 
-[☆ 阿波罗新闻网](https://fanq1.xyz/7) 
+[☆ 阿波罗新闻网](https://fanq3.xyz/7) 
 
-[☆ 看中国新闻网](https://fanq1.xyz/54) 
+[☆ 看中国新闻网](https://fanq3.xyz/54) 
 
-[☆ 干净世界](https://fanq1.xyz/1) 
+[☆ 干净世界](https://fanq3.xyz/1) 
 
-[☆ 法轮大法书籍](https://fanq1.xyz/99)
+[☆ 法轮大法书籍](https://fanq3.xyz/99)

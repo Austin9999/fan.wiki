@@ -1,26 +1,26 @@
 **◆ 天安门自焚事件真相《伪火》**
 
-[☆ 在线观看](https://gj7.xyz/0)
+[☆ 在线观看](https://fanq4.xyz/0)
 
 **◆ 1989六四事件**
 
-[☆ 在线观看](https://gj7.xyz/100)
+[☆ 在线观看](https://fanq4.xyz/100)
 
 **◆ 关于台湾的5大真相**
 
-[☆ 在线观看](https://gj7.xyz/107)
+[☆ 在线观看](https://fanq4.xyz/107)
 
 **◆ 历史真相系列纪录片《九评》**
 
-[☆ 在线观看](https://gj7.xyz/101)
+[☆ 在线观看](https://fanq4.xyz/101)
 
 **◆ 探秘贵州藏字石之六字天书**
 
-[☆ 在线观看](https://gj7.xyz/106)
+[☆ 在线观看](https://fanq4.xyz/106)
 
 **◆ 法轮大法创始人发表**
 
-[《为什么会有人类》](https://gj7.xyz/60)
+[《为什么会有人类》](https://fanq4.xyz/60)
 
 **◆ “三阿哥”的戏剧人生**
 
@@ -36,22 +36,22 @@
 
 **◆ 直翻海外站点**
 
-[☆ 动态网](https://gj7.xyz/20) 
+[☆ 动态网](https://fanq4.xyz/20) 
 
-[☆ 大纪元新闻网](https://gj7.xyz/90) 
+[☆ 大纪元新闻网](https://fanq4.xyz/90) 
 
-[☆ 希望之声](https://gj7.xyz/6) 
+[☆ 希望之声](https://fanq4.xyz/6) 
 
-[☆ 新唐人电视台](https://gj7.xyz/4) 
+[☆ 新唐人电视台](https://fanq4.xyz/4) 
 
-[☆ 新唐人直播](https://gj7.xyz/28) 
+[☆ 新唐人直播](https://fanq4.xyz/28) 
 
-[☆ 禁闻网](https://gj7.xyz/3) 
+[☆ 禁闻网](https://fanq4.xyz/3) 
 
-[☆ 阿波罗新闻网](https://gj7.xyz/7) 
+[☆ 阿波罗新闻网](https://fanq4.xyz/7) 
 
-[☆ 看中国新闻网](https://gj7.xyz/54) 
+[☆ 看中国新闻网](https://fanq4.xyz/54) 
 
-[☆ 干净世界](https://gj7.xyz/1) 
+[☆ 干净世界](https://fanq4.xyz/1) 
 
-[☆ 法轮大法书籍](https://gj7.xyz/99)
+[☆ 法轮大法书籍](https://fanq4.xyz/99)

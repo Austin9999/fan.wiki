@@ -1,3 +1,9 @@
+**2024年4月25日更新。**
+
+备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
+
+***
+
 **◆ 天安门自焚事件真相《伪火》**
 
 [☆ 在线观看](https://0895084.xyz/0)

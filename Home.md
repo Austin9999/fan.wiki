@@ -4,41 +4,25 @@
 
 ***
 
-**◆ 天安门自焚事件真相《伪火》**
+[天安门自焚事件真相《伪火》](https://0895084.xyz/0)
 
-[☆ 在线观看](https://0895084.xyz/0)
+[1989六四事件:广场备忘录-BBC News 中文](https://0895084.xyz/100)
 
-**◆ 1989六四事件:广场备忘录-BBC News 中文**
+[关于台湾的5大真相](https://0895084.xyz/107)
 
-[☆ 在线观看](https://0895084.xyz/100)
+[历史真相系列纪录片《九评》](https://0895084.xyz/101)
 
-**◆ 关于台湾的5大真相**
+[探秘贵州藏字石之六字天书](https://0895084.xyz/106)
 
-[☆ 在线观看](https://0895084.xyz/107)
+[法轮大法创始人发表《为什么会有人类》](https://0895084.xyz/60)
 
-**◆ 历史真相系列纪录片《九评》**
+[“三阿哥”的戏剧人生（上）](https://txsw.xyz/freedom/XYRS_s1_e335_v1_i1-XYRS_EP335_JGY01_new_final03-video_720P.mp4)
 
-[☆ 在线观看](https://0895084.xyz/101)
+[“三阿哥”的戏剧人生（中）](https://txsw.xyz/freedom/XYRS_s1_e336_v1_i1-XYRS336_JGY02_final02-video_720P.mp4)
 
-**◆ 探秘贵州藏字石之六字天书**
+[“三阿哥”的戏剧人生（下）](https://txsw.xyz/freedom/XYRS_s1_e337_v1_i1-XYRS337_JGY03_EC_Final-video_720P.mp4)
 
-[☆ 在线观看](https://0895084.xyz/106)
-
-**◆ 法轮大法创始人发表**
-
-[《为什么会有人类》](https://0895084.xyz/60)
-
-**◆ “三阿哥”的戏剧人生**
-
-   ☆ [（上） 在线观看及下载](https://txsw.xyz/freedom/XYRS_s1_e335_v1_i1-XYRS_EP335_JGY01_new_final03-video_720P.mp4)
-
-   ☆ [（中） 在线观看及下载](https://txsw.xyz/freedom/XYRS_s1_e336_v1_i1-XYRS336_JGY02_final02-video_720P.mp4)
-
-   ☆ [（下） 在线观看及下载](https://txsw.xyz/freedom/XYRS_s1_e337_v1_i1-XYRS337_JGY03_EC_Final-video_720P.mp4)
-
-**◆ 飞天大学教授章天亮博士谈另类避疫方法**
-
-☆ [在线观看及下载](https://txsw.xyz/freedom/avoid.mp4)
+[飞天大学教授章天亮博士谈另类避疫方法](https://txsw.xyz/freedom/avoid.mp4)
 
 **◆ 直翻海外站点**
 

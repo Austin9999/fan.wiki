@@ -18,11 +18,11 @@
 
 [法轮大法创始人发表《为什么会有人类》](https://0895084.xyz/60)
 
-[“三阿哥”的戏剧人生（上）](https://3580215.xyz/freedom/XYRS_s1_e335_v1_i1-XYRS_EP335_JGY01_new_final03-video_720P.mp4)
+[“三阿哥”的戏剧人生（上）](https://3580215.xyz/jgy1.mp4)
 
-[“三阿哥”的戏剧人生（中）](https://3580215.xyz/freedom/XYRS_s1_e336_v1_i1-XYRS336_JGY02_final02-video_720P.mp4)
+[“三阿哥”的戏剧人生（中）](https://3580215.xyz/freedom/jgy2.mp4)
 
-[“三阿哥”的戏剧人生（下）](https://3580215.xyz/freedom/XYRS_s1_e337_v1_i1-XYRS337_JGY03_EC_Final-video_720P.mp4)
+[“三阿哥”的戏剧人生（下）](https://3580215.xyz/freedom/jgy3.mp4)
 
 [飞天大学教授章天亮博士谈另类避疫方法](https://3580215.xyz/freedom/avoid.mp4)
 

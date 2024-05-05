@@ -6,9 +6,9 @@
 
 **真相视频推荐**：
 
-[天安门自焚事件真相《伪火》](https://gitlab.com/qwertyui12/ww/-/raw/main/Falsefire.mp4)
-
 [1989六四事件:广场备忘录-BBC News 中文](https://gitlab.com/shanghai20068/tam/-/raw/main/gc.mp4)
+
+[天安门自焚事件真相《伪火》](https://gitlab.com/qwertyui12/ww/-/raw/main/Falsefire.mp4)
 
 [关于台湾的5大真相](https://gitlab.com/shanghai20068/tam/-/raw/main/tw.mp4)
 

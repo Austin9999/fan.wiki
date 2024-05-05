@@ -16,7 +16,7 @@
 
 [探秘贵州藏字石之六字天书](https://0895084.xyz/106)
 
-[法轮大法创始人发表《为什么会有人类》](https://0895084.xyz/60)
+[法轮大法创始人发表《为什么会有人类》](https://gitlab.com/shanghai20068/tam/-/raw/main/jiangfa.mp4)
 
 [“三阿哥”的戏剧人生（上）](https://3580215.xyz/jgy1.mp4)
 

@@ -1,4 +1,4 @@
-**2024年4月30日更新。**
+**2024年5月5日更新。**
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 

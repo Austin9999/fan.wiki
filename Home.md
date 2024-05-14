@@ -12,11 +12,11 @@
 
 [关于台湾的5大真相](https://gitlab.com/Aileen5/free/-/raw/main/tw.mp4)
 
-[历史真相系列纪录片《九评》](https://4927919.xyz/101)
+[历史真相系列纪录片《九评》](https://zhifan4.xyz/101)
 
-[探秘贵州藏字石之六字天书](https://4927919.xyz/106)
+[探秘贵州藏字石之六字天书](https://zhifan4.xyz/106)
 
-[北宋预言《梅花诗》](https://4927919.xyz/63)
+[北宋预言《梅花诗》](https://zhifan4.xyz/63)
 
 [法轮大法创始人发表《为什么会有人类》](https://gitlab.com/Aileen5/free/-/raw/main/jiangfa.mp4)
 
@@ -30,24 +30,24 @@
 
 **◆ 直翻海外站点**
 
-[☆ 动态网](https://4927919.xyz/20) 
+动态网：https://zhifan4.xyz/20 
 
-[☆ 大纪元新闻网](https://4927919.xyz/90) 
+大纪元新闻网：https://zhifan4.xyz/90
 
-[☆ 希望之声](https://4927919.xyz/6) 
+希望之声：https://zhifan4.xyz/6
 
-[☆ 新唐人电视台](https://4927919.xyz/4) 
+新唐人电视台：https://zhifan4.xyz/4
 
-[☆ 新唐人直播](https://4927919.xyz/28) 
+新唐人直播：https://zhifan4.xyz/28
 
-[☆ 法轮大法书籍](https://4927919.xyz/99)
+法轮大法书籍：https://zhifan4.xyz/99
 
-[☆ 禁闻网](https://4927919.xyz/3) 
+禁闻网：https://zhifan4.xyz/3
 
-[☆ 阿波罗新闻网](https://4927919.xyz/7) 
+阿波罗新闻网：https://zhifan4.xyz/7
 
-[☆ 看中国新闻网](https://4927919.xyz/54) 
+看中国新闻网：https://zhifan4.xyz/54
 
-[☆ 干净世界](https://4927919.xyz/1) 
+干净世界：https://zhifan4.xyz/1
 
-[☆ 三退网](https://4927919.xyz/13)
+三退网：https://zhifan4.xyz/13

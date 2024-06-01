@@ -1,4 +1,4 @@
-**2024年5月14日更新。**
+**2024年6月1日更新。**
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 
@@ -30,26 +30,26 @@
 
 **◆ 直翻海外站点**
 
-动态网：https://zhifan4.xyz/20 
+动态网：https://4927919.xyz/20 
 
-大纪元新闻网：https://zhifan4.xyz/90
+大纪元新闻网：https://4927919.xyz/90
 
-希望之声：https://zhifan4.xyz/6
+希望之声：https://4927919.xyz/6
 
-新唐人电视台：https://zhifan4.xyz/4
+新唐人电视台：https://4927919.xyz/4
 
-新唐人直播：https://zhifan4.xyz/28
+新唐人直播：https://4927919.xyz/28
 
-法轮大法书籍：https://zhifan4.xyz/99
+法轮大法书籍：https://4927919.xyz/99
 
-禁闻网：https://zhifan4.xyz/3
+禁闻网：https://4927919.xyz/3
 
-阿波罗新闻网：https://zhifan4.xyz/7
+阿波罗新闻网：https://4927919.xyz/7
 
-看中国新闻网：https://zhifan4.xyz/54
+看中国新闻网：https://4927919.xyz/54
 
-干净世界：https://zhifan4.xyz/1
+干净世界：https://4927919.xyz/1
 
-三退网：https://zhifan4.xyz/13
+三退网：https://4927919.xyz/13
 
-YouTube：https://zhifan4.xyz/45
+YouTube：https://4927919.xyz/45

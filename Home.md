@@ -50,6 +50,4 @@
 
 干净世界：https://4927919.xyz/1
 
-三退网：https://4927919.xyz/13
-
 YouTube：https://4927919.xyz/45

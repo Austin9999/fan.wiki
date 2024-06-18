@@ -1,6 +1,6 @@
 **2024年6月18日更新。**
 
-备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
+备用地址：[GitLab](https://gitlab.com/beautygirl/fan/-/wikis/fan?version_id=86adaa376c1a9a81fa4d14290d5c0844c707f088)
 
 ***
 

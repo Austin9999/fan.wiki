@@ -1,7 +1,6 @@
-**2024年6月18日更新。**
+**2024年6月19日更新。**
 
-备用地址：[GitLab](https://gitlab.com/beautygirl/fan/-/wikis/fan?version_id=86adaa376c1a9a81fa4d14290d5c0844c707f088)
-
+备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 ***
 
 **真相视频推荐**：
@@ -22,26 +21,26 @@
 
 [飞天大学教授章天亮博士谈另类避疫方法](https://3580215.xyz/freedom/avoid.mp4)
 
-[历史真相系列纪录片《九评》](https://3626178.xyz/101)
+[历史真相系列纪录片《九评》](https://3196772.xyz/101)
 
-[探秘贵州藏字石之六字天书](https://3626178.xyz/106)
+[探秘贵州藏字石之六字天书](https://3196772.xyz/106)
 
-[北宋预言《梅花诗》](https://3626178.xyz/63)
+[北宋预言《梅花诗》](https://3196772.xyz/63)
 
 **◆ 直翻海外站点**
 
-动态网：https://3626178.xyz/20 
+动态网：https://3196772.xyz/20 
 
-大纪元新闻网：https://3626178.xyz/90
+大纪元新闻网：https://3196772.xyz/90
 
-新唐人电视台：https://3626178.xyz/4
+新唐人电视台：https://3196772.xyz/4
 
-新唐人直播：https://3626178.xyz/28
+新唐人直播：https://3196772.xyz/28
 
-法轮大法书籍：https://3626178.xyz/99
+法轮大法书籍：https://3196772.xyz/99
 
-看中国新闻网：https://3626178.xyz/54
+看中国新闻网：https://3196772.xyz/54
 
-干净世界：https://3626178.xyz/1
+干净世界：https://3196772.xyz/1
 
-YouTube：https://3626178.xyz/45
+YouTube：https://3196772.xyz/45

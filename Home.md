@@ -29,18 +29,18 @@
 
 **◆ 直翻海外站点**
 
-动态网：https://freefan.xyz/20 
+动态网：https://freefan.xyz/20   （建议保存）
 
-大纪元新闻网：https://freefan.xyz/90
+大纪元新闻网：https://freefan.xyz/90  （建议保存）
 
-新唐人电视台：https://freefan.xyz/4
+新唐人电视台：https://freefan.xyz/4  （建议保存）
 
-新唐人直播：https://freefan.xyz/28
+新唐人直播：https://freefan.xyz/28  （建议保存）
 
-法轮大法书籍：https://freefan.xyz/99
+法轮大法书籍：https://freefan.xyz/99  （建议保存）
 
-看中国新闻网：https://freefan.xyz/54
+看中国新闻网：https://freefan.xyz/54  （建议保存）
 
-干净世界：https://freefan.xyz/1
+干净世界：https://freefan.xyz/1  （建议保存）
 
-YouTube：https://freefan.xyz/45
+YouTube：https://freefan.xyz/45  （建议保存）

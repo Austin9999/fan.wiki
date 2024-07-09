@@ -1,4 +1,4 @@
-**2024年7月8日更新。**
+**2024年7月9日更新。**
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 ***
@@ -21,26 +21,26 @@
 
 [飞天大学教授章天亮博士谈另类避疫方法](https://3580215.xyz/freedom/avoid.mp4)
 
-[历史真相系列纪录片《九评》](https://431812.xyz/101)
+[历史真相系列纪录片《九评》](https://freefan.xyz/101)
 
-[探秘贵州藏字石之六字天书](https://431812.xyz/106)
+[探秘贵州藏字石之六字天书](https://freefan.xyz/106)
 
-[北宋预言《梅花诗》](https://431812.xyz/63)
+[北宋预言《梅花诗》](https://freefan.xyz/63)
 
 **◆ 直翻海外站点**
 
-动态网：https://431812.xyz/20 
+动态网：https://freefan.xyz/20  （建议保存）
 
-大纪元新闻网：https://431812.xyz/90 
+大纪元新闻网：https://freefan.xyz/90  （建议保存）
 
-新唐人电视台：https://431812.xyz/4  
+新唐人电视台：https://freefan.xyz/4   （建议保存）
 
-新唐人直播：https://431812.xyz/28  
+新唐人直播：https://freefan.xyz/28   （建议保存）
 
-法轮大法书籍：https://431812.xyz/99  
+法轮大法书籍：https://freefan.xyz/99   （建议保存）
 
-看中国新闻网：https://431812.xyz/54 
+看中国新闻网：https://freefan.xyz/54  （建议保存）
 
-干净世界：https://431812.xyz/1 
+干净世界：https://freefan.xyz/1  （建议保存）
 
-YouTube：https://431812.xyz/45 
+YouTube：https://freefan.xyz/45  （建议保存）

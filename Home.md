@@ -11,7 +11,7 @@
 
 [关于台湾的5大真相](https://gitlab.com/Aileen5/free/-/raw/main/tw.mp4) [备用](https://3580215.xyz/freedom/tw.mp4)
 
-[法轮大法创始人发表《为什么会有人类》](https://943496.xyz/60) [备用1](https://gitlab.com/Aileen5/free/-/raw/main/jiangfa.mp4)  [备用2](https://3580215.xyz/freedom/jiangfa.mp4)
+[法轮大法创始人发表《为什么会有人类》](https://943496.xyz/60) [备用](https://3580215.xyz/freedom/jiangfa.mp4)
 
 [历史真相系列纪录片《九评》](https://039928.xyz/101)
 

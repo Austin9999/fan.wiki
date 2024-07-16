@@ -5,13 +5,13 @@
 
 **真相视频推荐**：
 
-[1989六四事件:广场备忘录-BBC News 中文](https://gitlab.com/Aileen5/free/-/raw/main/gc.mp4) [备用](https://3580215.xyz/freedom/gc.mp4)
+[1989六四事件:广场备忘录-BBC News 中文](https://gitlab.com/Aileen5/free/-/raw/main/gc.mp4) 
 
-[天安门自焚事件真相《伪火》](https://gitlab.com/Aileen5/free/-/raw/main/Falsefire.mp4) [备用](https://3580215.xyz/freedom/Falsefire.mp4)
+[天安门自焚事件真相《伪火》](https://gitlab.com/Aileen5/free/-/raw/main/Falsefire.mp4)
 
-[关于台湾的5大真相](https://gitlab.com/Aileen5/free/-/raw/main/tw.mp4) [备用](https://3580215.xyz/freedom/tw.mp4)
+[关于台湾的5大真相](https://gitlab.com/Aileen5/free/-/raw/main/tw.mp4)
 
-[法轮大法创始人发表《为什么会有人类》](https://943496.xyz/60) [备用](https://3580215.xyz/freedom/jiangfa.mp4)
+[法轮大法创始人发表《为什么会有人类》](https://943496.xyz/60)
 
 [历史真相系列纪录片《九评》](https://039928.xyz/101)
 

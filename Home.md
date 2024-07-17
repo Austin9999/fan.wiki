@@ -11,13 +11,13 @@
 
 [关于台湾的5大真相](https://gitlab.com/Aileen5/free/-/raw/main/tw.mp4)
 
-[法轮大法创始人发表《为什么会有人类》](https://gitlab.com/Aileen5/free/-/raw/main/jiangfa.mp4)
+[法轮大法创始人发表《为什么会有人类》](https://943496.xyz/62)
 
 [历史真相系列纪录片《九评》](https://431812.xyz/101)
 
 [探秘贵州藏字石之六字天书](https://431812.xyz/106)
 
-[北宋预言《梅花诗》](https://431812.xyz63)
+[北宋预言《梅花诗》](https://431812.xyz/63)
 
 **◆ 直翻海外站点**
 

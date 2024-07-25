@@ -13,6 +13,8 @@
 
 [法轮大法创始人发表《为什么会有人类》](https://gitlab.com/Aileen5/free/-/raw/main/jiangfa.mp4)
 
+[【台湾演义】解谜法轮功 气功或宗教？](https://970440.xyz/91)
+
 [历史真相系列纪录片《九评》](https://970440.xyz/101)
 
 [探秘贵州藏字石之六字天书](https://970440.xyz/106)

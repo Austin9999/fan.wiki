@@ -11,7 +11,7 @@
 
 [关于台湾的5大真相](https://gitlab.com/Aileen5/free/-/raw/main/tw.mp4)
 
-[法轮大法创始人发表《为什么会有人类》](https://gitlab.com/Aileen5/free/-/raw/main/jiangfa.mp4)
+[法轮大法创始人发表《为什么会有人类》](https://970440.xyz/60)
 
 [【台湾演义】解谜法轮功 气功或宗教？](https://970440.xyz/91)
 
@@ -25,32 +25,16 @@
 
 动态网：https://970440.xyz/20 
 
-动态网：https://climbwall.site/20 
-
 大纪元新闻网：https://970440.xyz/90
-
-大纪元新闻网：https://climbwall.site/90
 
 新唐人电视台：https://970440.xyz/4
 
-新唐人电视台：https://climbwall.site/4
-
 新唐人直播：https://970440.xyz/28
-
-新唐人直播：https://climbwall.site/28
 
 法轮大法书籍：https://970440.xyz/99 
 
-法轮大法书籍：https://climbwall.site/99 
-
 看中国新闻网：https://970440.xyz/54 
-
-看中国新闻网：https://climbwall.site/54 
 
 干净世界：https://970440.xyz/1 
 
-干净世界：https://climbwall.site/1 
-
 YouTube：https://970440.xyz/45 
-
-YouTube：https://climbwall.site/45 

@@ -11,7 +11,7 @@
 
 [关于台湾的5大真相](https://gitlab.com/Aileen5/free/-/raw/main/tw.mp4)
 
-[法轮大法创始人发表《为什么会有人类》](https://gitlab.com/Aileen5/free/-/raw/main/jiangfa.mp4)
+[法轮大法创始人发表《为什么会有人类》](https://233579.xyz/60)
 
 [【台湾演义】解谜法轮功 气功或宗教？](https://233579.xyz/91)
 

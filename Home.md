@@ -19,6 +19,8 @@
 
 [探秘贵州藏字石之六字天书](https://aa9.xyz/106)
 
+[飞天大学教授章天亮博士谈另类避疫方法](https://txsw.xyz/freedom/avoid.mp4)
+
 [北宋预言《梅花诗》](https://aa9.xyz/63)
 
 **◆ 直翻海外站点**

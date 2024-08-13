@@ -34,15 +34,15 @@
 
 希望之声：https://2ff.xyz/6
 
-明慧广播修炼故事：https://2ff.xyz/32
-
-法轮大法书籍：https://2ff.xyz/99
-
 看中国新闻网：https://2ff.xyz/54
 
 干净世界：https://2ff.xyz/1
 
 YouTube：https://2ff.xyz/45 
+
+明慧广播修炼故事：https://2ff.xyz/32
+
+法轮大法书籍：https://2ff.xyz/99
 
 ***
 

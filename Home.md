@@ -38,7 +38,7 @@
 
 干净世界：https://2ff.xyz/1
 
-YouTube：https://2ff.xyz/45 
+YouTube：https://2ff.xyz/45  （视频播放不稳定，还在研究）
 
 明慧广播修炼故事：https://2ff.xyz/32
 

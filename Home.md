@@ -38,8 +38,6 @@
 
 看中国新闻网：https://4zz.xyz/54
 
-YouTube：https://4zz.xyz/45  （视频播放不稳定，还在研究）
-
 明慧广播修炼故事：https://4zz.xyz/32
 
 法轮大法书籍：https://4zz.xyz/99

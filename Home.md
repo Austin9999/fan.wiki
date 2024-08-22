@@ -38,8 +38,6 @@
 
 法轮大法书籍：https://7zz.xyz/99
 
-YouTube镜像(invidious)：https://7zz.xyz/55
-
 ***
 
 有问题可以发邮件至海外邮箱zhifan999@proton.me

@@ -1,4 +1,4 @@
-**北京时间2024年8月22日15点30分更新。网址前面的https不能少。一般每天会更新两次，如果白天更新的不能用，可以试试晚上的。**
+**北京时间2024年8月24日9点30分更新。网址前面的https不能少。**
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 
@@ -12,31 +12,31 @@
 
 [关于台湾的5大真相](https://gitlab.com/Aileen5/free/-/raw/main/tw.mp4)
 
-[法轮大法创始人发表《为什么会有人类》](https://7zz.xyz/60)
+[法轮大法创始人发表《为什么会有人类》](https://ee1.xyz/60)
 
-[历史真相系列纪录片《九评》](https://7zz.xyz/101)
+[历史真相系列纪录片《九评》](https://ee1.xyz/101)
 
 [飞天大学教授章天亮博士谈另类避疫方法](https://txsw.xyz/freedom/avoid.mp4)
 
-[北宋预言《梅花诗》](https://7zz.xyz/63)
+[北宋预言《梅花诗》](https://ee1.xyz/63)
 
 **◆ 直翻海外站点**
 
-动态网：https://7zz.xyz/20
+动态网：https://ee1.xyz/20
 
-干净世界：https://7zz.xyz/1
+干净世界：https://ee1.xyz/1
 
-大纪元新闻网：https://7zz.xyz/90
+大纪元新闻网：https://ee1.xyz/90
 
-新唐人电视台：https://7zz.xyz/4
+新唐人电视台：https://ee1.xyz/4
 
-希望之声：https://7zz.xyz/6
+希望之声：https://ee1.xyz/6
 
-看中国新闻网：https://7zz.xyz/54
+看中国新闻网：https://ee1.xyz/54
 
-明慧广播修炼故事：https://7zz.xyz/32
+明慧广播修炼故事：https://ee1.xyz/32
 
-法轮大法书籍：https://7zz.xyz/99
+法轮大法书籍：https://ee1.xyz/99
 
 ***
 

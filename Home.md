@@ -38,7 +38,7 @@
 
 法轮大法书籍：https://717654.xyz/99
 
-备用：
+备用网址：
 
 干净世界：https://s3.us-east-1.amazonaws.com/tcxs/cgj.html
 

@@ -1,4 +1,4 @@
-**北京时间2024年9月5日22点30分更新。网址前面的https不能少。**
+**北京时间2024年9月7日14点30分更新。网址前面的https不能少。**
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 
@@ -37,6 +37,16 @@
 明慧广播修炼故事：https://717654.xyz/32
 
 法轮大法书籍：https://717654.xyz/99
+
+备用：
+
+干净世界：https://s3.us-east-1.amazonaws.com/tcxs/cgj.html
+
+新唐人电视台：https://s3.us-east-1.amazonaws.com/tcxs/cnd.html
+
+希望之声：https://s3.us-east-1.amazonaws.com/tcxs/chp.html
+
+法轮大法书籍：https://s3.us-east-1.amazonaws.com/tcxs/fldf.html
 
 ***
 

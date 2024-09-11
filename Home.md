@@ -1,4 +1,4 @@
-**北京时间2024年9月9日0点30分更新。网址前面的https不能少。**
+**北京时间2024年9月11日10点30分更新。网址前面的https不能少。**
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 
@@ -12,34 +12,37 @@
 
 [关于台湾的5大真相](https://gitlab.com/Aileen5/free/-/raw/main/tw.mp4)
 
-[法轮大法创始人发表《为什么会有人类》](https://3ee.xyz/60)
+[法轮大法创始人发表《为什么会有人类》](https://10ee.xyz/60)
 
-[历史真相系列纪录片《九评》](https://3ee.xyz/101)
+[历史真相系列纪录片《九评》](https://10ee.xyz/101)
 
 [飞天大学教授章天亮博士谈另类避疫方法](https://txsw.xyz/freedom/avoid.mp4)
 
-[北宋预言《梅花诗》](https://3ee.xyz/63)
+[北宋预言《梅花诗》](https://10ee.xyz/63)
 
 **◆ 直翻海外站点**
 
-动态网：https://3ee.xyz/20
+动态网：https://10ee.xyz/20
 
-干净世界：https://3ee.xyz/1
+动态网：https://11ee.xyz/20
 
-大纪元新闻网：https://3ee.xyz/90
+干净世界：https://10ee.xyz/1
 
-新唐人电视台：https://3ee.xyz/4
+干净世界：https://11ee.xyz/1
 
-希望之声：https://3ee.xyz/6
+大纪元新闻网：https://10ee.xyz/90
 
-看中国新闻网：https://3ee.xyz/54
+新唐人电视台：https://10ee.xyz/4
 
-YouTube：https://3ee.xyz/45
+希望之声：https://10ee.xyz/6
 
-明慧广播修炼故事：https://3ee.xyz/32
+看中国新闻网：https://10ee.xyz/54
 
-法轮大法书籍：https://3ee.xyz/99
+明慧广播修炼故事：https://10ee.xyz/32
 
+法轮大法书籍：https://10ee.xyz/99
+
+YouTube：https://10ee.xyz/45
 
 ***
 

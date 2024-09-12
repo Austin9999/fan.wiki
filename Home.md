@@ -46,11 +46,7 @@
 
 动态网：https://10ee.xyz/20
 
-动态网：https://11ee.xyz/20
-
 干净世界：https://10ee.xyz/1
-
-干净世界：https://11ee.xyz/1
 
 大纪元新闻网：https://10ee.xyz/90
 

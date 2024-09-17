@@ -1,4 +1,4 @@
-**北京时间2024年9月14日22点30分更新。网址前面的https不能少。**
+**北京时间2024年9月14日。网址前面的https不能少。**
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 

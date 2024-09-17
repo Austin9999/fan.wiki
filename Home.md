@@ -1,4 +1,4 @@
-**北京时间2024年9月17日。网址前面的https不能少。**
+**北京时间2024年9月18日更新，修复干净世界。网址前面的https不能少。**
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 
@@ -46,25 +46,25 @@
 
 **◆ 直翻海外站点**
 
-动态网：https://10ee.xyz/20
+动态网：https://12ee.xyz/20
 
-干净世界：https://10ee.xyz/1
+干净世界：https://12ee.xyz/1
 
-大纪元新闻网：https://10ee.xyz/90
+大纪元新闻网：https://12ee.xyz/90
 
-新唐人电视台：https://10ee.xyz/4
+新唐人电视台：https://12ee.xyz/4
 
-希望之声：https://10ee.xyz/6
+希望之声：https://12ee.xyz/6
 
-看中国新闻网：https://10ee.xyz/54
+看中国新闻网：https://12ee.xyz/54
 
-明慧广播修炼故事：https://10ee.xyz/32
+明慧广播修炼故事：https://12ee.xyz/32
 
-法轮大法书籍：https://10ee.xyz/99
+法轮大法书籍：https://12ee.xyz/99
 
-YouTube：https://10ee.xyz/45
+YouTube：https://12ee.xyz/45
 
-三退（退党、团、队）保平安：https://10ee.xyz/13
+三退（退党、团、队）保平安：https://12ee.xyz/13
 
 [三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)
 

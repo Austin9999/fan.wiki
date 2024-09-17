@@ -1,4 +1,4 @@
-**北京时间2024年9月14日。网址前面的https不能少。**
+**北京时间2024年9月17日。网址前面的https不能少。**
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 
@@ -19,6 +19,8 @@
 [飞天大学教授章天亮博士谈另类避疫方法](https://txsw.xyz/freedom/avoid.mp4)
 
 [北宋预言《梅花诗》](https://10ee.xyz/63)
+
+[贵州藏字石](https://gitlab.com/Aileen5/free/-/raw/main/gzrock.mp4)
 
 **◆ 翻墙软件下载**
 

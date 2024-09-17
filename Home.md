@@ -64,6 +64,8 @@ YouTube：https://10ee.xyz/45
 
 三退（退党、团、队）保平安：https://10ee.xyz/13
 
+[三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)
+
 ***
 
 有问题可以发邮件至海外邮箱zhifan999@proton.me

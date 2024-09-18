@@ -1,4 +1,4 @@
-**北京时间2024年9月18日更新，修复干净世界。网址前面的https不能少。**
+**北京时间2024年9月18日更新。**
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 
@@ -67,6 +67,10 @@ YouTube：https://12ee.xyz/45
 三退（退党、团、队）保平安：https://12ee.xyz/13
 
 [三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)
+
+◆ 备用网址（长效）：http://52.65.181.255/abcde
+
+（如果前面直翻海外站点网址临时失效无法访问，请您点击使用这个备用网址）
 
 ***
 

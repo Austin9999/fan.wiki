@@ -64,7 +64,9 @@
 
 YouTube：https://12ee.xyz/45
 
-Google搜索：[地址](https://3.356966.xyz/aaabbbccc/https/www.google.co.kr)
+[YouTube手机版](https://3.356966.xyz/aaabbbccc/https/m.youtube.com) (只适合手机)
+
+[Google搜索](https://3.356966.xyz/aaabbbccc/https/www.google.co.kr)
 
 三退（退党、团、队）保平安：https://12ee.xyz/13
 

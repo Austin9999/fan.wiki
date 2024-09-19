@@ -1,4 +1,4 @@
-**北京时间2024年9月18日更新。**
+**北京时间2024年9月19日更新。**
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 
@@ -63,6 +63,8 @@
 法轮大法书籍：https://12ee.xyz/99
 
 YouTube：https://12ee.xyz/45
+
+Google搜索：[地址](https://3.356966.xyz/aaabbbccc/https/www.google.co.kr)
 
 三退（退党、团、队）保平安：https://12ee.xyz/13
 

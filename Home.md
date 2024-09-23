@@ -76,7 +76,9 @@
 
 法轮大法书籍：https://12ee.xyz/99
 
-自媒体频道汇总：https://12ee.xyz/88
+自媒体频道汇总1：https://12ee.xyz/88
+
+自媒体频道汇总2：https://12ee.xyz/89
 
 YouTube：https://12ee.xyz/45
 

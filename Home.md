@@ -84,7 +84,7 @@
 
 YouTube：https://12ee.xyz/45
 
-[YouTube手机版](https://3.356966.xyz/aaabbbccc/https/m.youtube.com) (只适合手机)
+[YouTube手机版](https://3.356966.xyz/aaabbbccc/https/m.youtube.com) 
 
 [Google搜索](https://3.356966.xyz/aaabbbccc/https/www.google.co.kr)
 

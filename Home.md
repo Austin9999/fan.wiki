@@ -20,15 +20,15 @@
 
 [关于台湾的5大真相](https://gitlab.com/Aileen5/free/-/raw/main/tw.mp4)
 
-[法轮大法创始人发表《为什么会有人类》](https://bb6.xyz/60)
+[法轮大法创始人发表《为什么会有人类》](https://12ee.xyz/60)
 
-[历史真相系列纪录片《九评》](https://bb6.xyz/101)
+[历史真相系列纪录片《九评》](https://12ee.xyz/101)
 
 [飞天大学教授章天亮博士谈另类避疫方法](https://txsw.xyz/freedom/avoid.mp4)
 
-[北宋预言《梅花诗》](https://bb6.xyz/63)
+[北宋预言《梅花诗》](https://12ee.xyz/63)
 
-[贵州藏字石](https://bb6.xyz/106)
+[贵州藏字石](https://12ee.xyz/106)
 
 **◆ 翻墙软件下载**
 
@@ -54,41 +54,41 @@
 
 **◆ 直翻海外站点**
 
-动态网：https://bb6.xyz/20
+动态网：https://12ee.xyz/20
 
-干净世界：https://bb6.xyz/1
+干净世界：https://12ee.xyz/1
 
-大纪元新闻网：https://bb6.xyz/90
+大纪元新闻网：https://12ee.xyz/90
 
-新唐人电视台：https://bb6.xyz/4
+新唐人电视台：https://12ee.xyz/4
 
-新唐人直播：https://bb6.xyz/28
+新唐人直播：https://12ee.xyz/28
 
-希望之声：https://bb6.xyz/6
+希望之声：https://12ee.xyz/6
 
-看中国新闻网：https://bb6.xyz/54
+看中国新闻网：https://12ee.xyz/54
 
-自由亚洲电台：https://bb6.xyz/65
+自由亚洲电台：https://12ee.xyz/65
 
-美国之音：https://bb6.xyz/66
+美国之音：https://12ee.xyz/66
 
-阿波罗新闻网：https://bb6.xyz/7
+阿波罗新闻网：https://12ee.xyz/7
 
-明慧广播修炼故事：https://bb6.xyz/32
+明慧广播修炼故事：https://12ee.xyz/32
 
-法轮大法书籍：https://bb6.xyz/99
+法轮大法书籍：https://12ee.xyz/99
 
-自媒体频道汇总1：https://bb6.xyz/88
+自媒体频道汇总1：https://12ee.xyz/88
 
-自媒体频道汇总2：https://bb6.xyz/89
+自媒体频道汇总2：https://12ee.xyz/89
 
-YouTube：https://bb6.xyz/45
+YouTube：https://12ee.xyz/45
 
 [YouTube手机版](https://3.356966.xyz/aaabbbccc/https/m.youtube.com) 
 
 [Google搜索](https://3.356966.xyz/aaabbbccc/https/www.google.co.kr)
 
-三退（退党、团、队）保平安：https://bb6.xyz/13
+三退（退党、团、队）保平安：https://12ee.xyz/13
 
 [三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)
 

@@ -86,7 +86,7 @@ YouTube：https://909206.xyz/45
 
 [YouTube手机版](https://3.356966.xyz/aaabbbccc/https/m.youtube.com) 
 
-[Google搜索](https://3.356966.xyz/aaabbbccc/https/www.google.co.kr)
+[Google搜索](https://3.356966.xyz/aaabbbccc/https/www.google.com)
 
 三退（退党、团、队）保平安：https://909206.xyz/13
 

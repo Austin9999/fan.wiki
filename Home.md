@@ -84,7 +84,7 @@
 
 YouTube：https://909206.xyz/45
 
-[YouTube手机版](https://3.356966.xyz/aaabbbccc/https/m.youtube.com) 
+[YouTube手机版](https://3.356966.xyz/aaabbbccc/https/m.youtube.com/@NTDCHINESE/videos)
 
 [Google搜索](https://3.356966.xyz/aaabbbccc/https/www.google.com)
 

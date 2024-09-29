@@ -1,4 +1,4 @@
-**北京时间2024年9月25日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
+**北京时间2024年9月30日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
 
 **近期重要更新:**
 
@@ -83,8 +83,6 @@
 自媒体频道汇总2：https://909206.xyz/89
 
 YouTube：https://909206.xyz/45
-
-[YouTube手机版](https://3.356966.xyz/aaabbbccc/https/m.youtube.com/@NTDCHINESE/videos)
 
 [Google搜索](https://3.356966.xyz/aaabbbccc/https/www.google.com)
 

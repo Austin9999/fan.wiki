@@ -84,13 +84,13 @@
 
 YouTube：https://12ee.xyz/45
 
-[Google搜索](https://4.356966.xyz/aaabbbccc/https/www.google.com)
-
 [网站导航](https://4.356966.xyz/aaabbbccc/https/fanfan1.xyz/daohang/)
 
 三退（退党、团、队）保平安：https://909206.xyz/13
 
 [三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)
+
+◆ ** 备用网址**：https://4.356966.xyz/aaabbbccc/
 
 ◆ **备用网址（长效）**：http://52.65.181.255/abcde
 

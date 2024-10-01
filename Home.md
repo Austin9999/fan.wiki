@@ -84,7 +84,7 @@
 
 YouTube/网站导航：https://4.356966.xyz/aaabbbccc/
 
-三退（退党、团、队）保平安：https://909206.xyz/13
+三退（退党、团、队）保平安：https://13ee.xyz/13
 
 [三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)
 

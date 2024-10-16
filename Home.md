@@ -1,4 +1,4 @@
-**北京时间2024年10月14日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
+**北京时间2024年10月16日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 
@@ -12,17 +12,17 @@
 
 [关于台湾的5大真相](https://6.356966.xyz/aaabbbccc/https/www.youtube.com/watch?v=O2hbHbdYG2w&ab_channel=Leonard)
 
-[法轮大法创始人发表《为什么会有人类》](https://13ee.xyz/60)
+[法轮大法创始人发表《为什么会有人类》](https://14ee.xyz/60)
 
-[法轮大法创始人发表《为什么人类是迷的社会》](https://13ee.xyz/98)
+[法轮大法创始人发表《为什么人类是迷的社会》](https://14ee.xyz/98)
 
-[历史真相系列纪录片《九评》](https://13ee.xyz/101)
+[历史真相系列纪录片《九评》](https://14ee.xyz/101)
 
 [飞天大学教授章天亮博士谈另类避疫方法](https://txsw.xyz/freedom/avoid.mp4)
 
-[北宋预言《梅花诗》](https://13ee.xyz/63)
+[北宋预言《梅花诗》](https://14ee.xyz/63)
 
-[贵州藏字石](https://13ee.xyz/106)
+[贵州藏字石](https://14ee.xyz/106)
 
 **◆ 翻墙软件下载**
 
@@ -48,37 +48,37 @@
 
 **◆ 直翻海外站点**
 
-动态网：https://13ee.xyz/20
+动态网：https://14ee.xyz/20
 
-干净世界：https://13ee.xyz/1
+干净世界：https://14ee.xyz/1
 
-大纪元新闻网：https://13ee.xyz/90
+大纪元新闻网：https://14ee.xyz/90
 
-新唐人电视台：https://13ee.xyz/4
+新唐人电视台：https://14ee.xyz/4
 
-新唐人直播：https://13ee.xyz/28
+新唐人直播：https://14ee.xyz/28
 
-希望之声：https://13ee.xyz/6
+希望之声：https://14ee.xyz/6
 
-看中国新闻网：https://13ee.xyz/54
+看中国新闻网：https://14ee.xyz/54
 
-自由亚洲电台：https://13ee.xyz/65
+自由亚洲电台：https://14ee.xyz/65
 
-美国之音：https://13ee.xyz/66
+美国之音：https://14ee.xyz/66
 
-阿波罗新闻网：https://13ee.xyz/7
+阿波罗新闻网：https://14ee.xyz/7
 
-明慧广播修炼故事：https://13ee.xyz/32
+明慧广播修炼故事：https://14ee.xyz/32
 
-法轮大法书籍：https://13ee.xyz/99
+法轮大法书籍：https://14ee.xyz/99
 
-自媒体频道汇总1：https://13ee.xyz/88
+自媒体频道汇总1：https://14ee.xyz/88
 
-自媒体频道汇总2：https://13ee.xyz/89
+自媒体频道汇总2：https://14ee.xyz/89
 
-YouTube/网站导航：https://5.356966.xyz/aaabbbccc/
+YouTube/网站导航：https://7.356966.xyz/aaabbbccc/
 
-三退（退党、团、队）保平安：https://13ee.xyz/13
+三退（退党、团、队）保平安：https://14ee.xyz/13
 
 [三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)
 

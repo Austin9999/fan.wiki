@@ -50,110 +50,23 @@
 
 **◆ 直翻海外站点**
 
-
-<table id="tablepress-1">
-<thead>
-<tr>
-<th>网站</th>
-<th>地址1</th>
-<th>地址2</th>
-<th>地址3</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<tr>
-<td>动态网</td>
-<td>https://11.15ee.xyz/20</td>
-<td>https://12.15ee.xyz/20</td>
-<td>https://13.15ee.xyz/20</td>
-</tr>
-<tr>
-<td>干净世界</td>
-<td>https://11.15ee.xyz/1</td>
-<td>https://12.15ee.xyz/1</td>
-<td>https://13.15ee.xyz/1</td>
-</tr>
-<tr>
-<td>大纪元新闻网</td>
-<td>https://11.15ee.xyz/90</td>
-<td>https://12.15ee.xyz/90</td>
-<td>https://13.15ee.xyz/90</td>
-</tr>
-<tr>
-<td>新唐人电视台</td>
-<td>https://11.15ee.xyz/4</td>
-<td>https://12.15ee.xyz/4</td>
-<td>https://13.15ee.xyz/4</td>
-</tr>
-<tr>
-<td>新唐人直播</td>
-<td>https://11.15ee.xyz/28</td>
-<td>https://12.15ee.xyz/28</td>
-<td>https://13.15ee.xyz/28</td>
-</tr>
-<tr>
-<td>希望之声</td>
-<td>https://11.15ee.xyz/6</td>
-<td>https://12.15ee.xyz/6</td>
-<td>https://13.15ee.xyz/6</td>
-</tr>
-<tr>
-<td>自由亚洲电台</td>
-<td>https://11.15ee.xyz/65</td>
-<td>https://12.15ee.xyz/65</td>
-<td>https://13.15ee.xyz/65</td>
-</tr>
-<tr>
-<td>美国之音</td>
-<td>https://11.15ee.xyz/66</td>
-<td>https://12.15ee.xyz/66</td>
-<td>https://13.15ee.xyz/66</td>
-</tr>
-<tr>
-<td>阿波罗新闻网</td>
-<td>https://11.15ee.xyz/7</td>
-<td>https://12.15ee.xyz/7</td>
-<td>https://13.15ee.xyz/7</td>
-</tr>
-<tr>
-<td>明慧广播修炼故事</td>
-<td>https://11.15ee.xyz/32</td>
-<td>https://12.15ee.xyz/32</td>
-<td>https://13.15ee.xyz/32</td>
-</tr>
-<tr>
-<td>法轮大法书籍</td>
-<td>https://11.15ee.xyz/99</td>
-<td>https://12.15ee.xyz/99</td>
-<td>https://13.15ee.xyz/99</td>
-</tr>
-<tr>
-<td>自媒体频道汇总1</td>
-<td>https://11.15ee.xyz/88</td>
-<td>https://12.15ee.xyz/88</td>
-<td>https://13.15ee.xyz/88</td>
-</tr>
-<tr>
-<td>自媒体频道汇总2</td>
-<td>https://11.15ee.xyz/89</td>
-<td>https://12.15ee.xyz/89</td>
-<td>https://13.15ee.xyz/89</td>
-</tr>
-<tr>
-<td>三退(退党、团、队)保平安</td>
-<td>https://11.15ee.xyz/13</td>
-<td>https://12.15ee.xyz/13</td>
-<td>https://13.15ee.xyz/13</td>
-</tr>
-<tr>
-<td>YouTube/网站导航</td>
-<td>https://10.356966.xyz/aaabbbccc/</td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
+| 网站                  | 地址1                                | 地址2                                | 地址3                                |
+|---------------------|-------------------------------------|-------------------------------------|-------------------------------------|
+| 动态网               | [https://11.15ee.xyz/20](https://11.15ee.xyz/20)   | [https://12.15ee.xyz/20](https://12.15ee.xyz/20)   | [https://13.15ee.xyz/20](https://13.15ee.xyz/20)   |
+| 干净世界             | [https://11.15ee.xyz/1](https://11.15ee.xyz/1)     | [https://12.15ee.xyz/1](https://12.15ee.xyz/1)     | [https://13.15ee.xyz/1](https://13.15ee.xyz/1)     |
+| 大纪元新闻网         | [https://11.15ee.xyz/90](https://11.15ee.xyz/90)   | [https://12.15ee.xyz/90](https://12.15ee.xyz/90)   | [https://13.15ee.xyz/90](https://13.15ee.xyz/90)   |
+| 新唐人电视台         | [https://11.15ee.xyz/4](https://11.15ee.xyz/4)     | [https://12.15ee.xyz/4](https://12.15ee.xyz/4)     | [https://13.15ee.xyz/4](https://13.15ee.xyz/4)     |
+| 新唐人直播           | [https://11.15ee.xyz/28](https://11.15ee.xyz/28)   | [https://12.15ee.xyz/28](https://12.15ee.xyz/28)   | [https://13.15ee.xyz/28](https://13.15ee.xyz/28)   |
+| 希望之声             | [https://11.15ee.xyz/6](https://11.15ee.xyz/6)     | [https://12.15ee.xyz/6](https://12.15ee.xyz/6)     | [https://13.15ee.xyz/6](https://13.15ee.xyz/6)     |
+| 自由亚洲电台         | [https://11.15ee.xyz/65](https://11.15ee.xyz/65)   | [https://12.15ee.xyz/65](https://12.15ee.xyz/65)   | [https://13.15ee.xyz/65](https://13.15ee.xyz/65)   |
+| 美国之音             | [https://11.15ee.xyz/66](https://11.15ee.xyz/66)   | [https://12.15ee.xyz/66](https://12.15ee.xyz/66)   | [https://13.15ee.xyz/66](https://13.15ee.xyz/66)   |
+| 阿波罗新闻网         | [https://11.15ee.xyz/7](https://11.15ee.xyz/7)     | [https://12.15ee.xyz/7](https://12.15ee.xyz/7)     | [https://13.15ee.xyz/7](https://13.15ee.xyz/7)     |
+| 明慧广播修炼故事     | [https://11.15ee.xyz/32](https://11.15ee.xyz/32)   | [https://12.15ee.xyz/32](https://12.15ee.xyz/32)   | [https://13.15ee.xyz/32](https://13.15ee.xyz/32)   |
+| 法轮大法书籍         | [https://11.15ee.xyz/99](https://11.15ee.xyz/99)   | [https://12.15ee.xyz/99](https://12.15ee.xyz/99)   | [https://13.15ee.xyz/99](https://13.15ee.xyz/99)   |
+| 自媒体频道汇总1     | [https://11.15ee.xyz/88](https://11.15ee.xyz/88)   | [https://12.15ee.xyz/88](https://12.15ee.xyz/88)   | [https://13.15ee.xyz/88](https://13.15ee.xyz/88)   |
+| 自媒体频道汇总2     | [https://11.15ee.xyz/89](https://11.15ee.xyz/89)   | [https://12.15ee.xyz/89](https://12.15ee.xyz/89)   | [https://13.15ee.xyz/89](https://13.15ee.xyz/89)   |
+| 三退(退党、团、队)保平安 | [https://11.15ee.xyz/13](https://11.15ee.xyz/13)   | [https://12.15ee.xyz/13](https://12.15ee.xyz/13)   | [https://13.15ee.xyz/13](https://13.15ee.xyz/13)   |
+| YouTube/网站导航    | [https://10.356966.xyz/aaabbbccc/](https://10.356966.xyz/aaabbbccc/) |                                     |                                     |
 
 [三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)
 

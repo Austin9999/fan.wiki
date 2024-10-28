@@ -2,7 +2,6 @@
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 
-**注意**：最近进行了一些优化，如果11.15ee.xyz域名被封，可以自己修改二级域名的前缀，即数字11可以变为任意数字或字母，不限数字或字母的个数，比如222.15ee.xyz、12345.15ee.xyz、aaa.15ee.xyz、abcde.15ee.xyz等等。如果主域名15ee.xyz没封，那么这个方法就可行，反之需要更换主域名。
 
 ***
 

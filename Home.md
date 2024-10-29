@@ -65,11 +65,12 @@
 | 自媒体频道汇总1     | [https://11.15ee.xyz/88](https://11.15ee.xyz/88)   | [https://12.15ee.xyz/88](https://12.15ee.xyz/88)   | [https://13.15ee.xyz/88](https://13.15ee.xyz/88)   |
 | 自媒体频道汇总2     | [https://11.15ee.xyz/89](https://11.15ee.xyz/89)   | [https://12.15ee.xyz/89](https://12.15ee.xyz/89)   | [https://13.15ee.xyz/89](https://13.15ee.xyz/89)   |
 | 三退(退党、团、队)保平安 | [https://11.15ee.xyz/13](https://11.15ee.xyz/13)   | [https://12.15ee.xyz/13](https://12.15ee.xyz/13)   | [https://13.15ee.xyz/13](https://13.15ee.xyz/13)   |
-| YouTube/网站导航    | [https://10.356966.xyz/aaabbbccc/](https://10.356966.xyz/aaabbbccc/) |                                     |                                     |
 
-| 网站                  | 地址                                | 备注                           |
-|---------------------|-------------------------------------|-------------------------------------|
-|天潮信使               | [https://s3.us-east-1.amazonaws.com/xinshi/cleft.html](https://s3.us-east-1.amazonaws.com/xinshi/cleft.html)   | 访问后会自动获取可用的地址 | 
+| 平台         | 链接                                                                                   |
+|--------------|----------------------------------------------------------------------------------------|
+| YouTube/网站导航 | [https://10.356966.xyz/aaabbbccc/](https://10.356966.xyz/aaabbbccc/)               |
+| 天潮信使     | [https://s3.us-east-1.amazonaws.com/xinshi/cleft.html](https://s3.us-east-1.amazonaws.com/xinshi/cleft.html) |
+
 
 [三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)
 

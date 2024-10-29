@@ -1,4 +1,4 @@
-**北京时间2024年10月27日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
+**北京时间2024年10月29日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 
@@ -66,6 +66,10 @@
 | 自媒体频道汇总2     | [https://11.15ee.xyz/89](https://11.15ee.xyz/89)   | [https://12.15ee.xyz/89](https://12.15ee.xyz/89)   | [https://13.15ee.xyz/89](https://13.15ee.xyz/89)   |
 | 三退(退党、团、队)保平安 | [https://11.15ee.xyz/13](https://11.15ee.xyz/13)   | [https://12.15ee.xyz/13](https://12.15ee.xyz/13)   | [https://13.15ee.xyz/13](https://13.15ee.xyz/13)   |
 | YouTube/网站导航    | [https://10.356966.xyz/aaabbbccc/](https://10.356966.xyz/aaabbbccc/) |                                     |                                     |
+
+| 网站                  | 地址                                | 备注                           |
+|---------------------|-------------------------------------|-------------------------------------|
+|天潮信使               | [https://s3.us-east-1.amazonaws.com/xinshi/cleft.html](https://s3.us-east-1.amazonaws.com/xinshi/cleft.html)   | 访问后会自动获取可用的地址 | 
 
 [三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)
 

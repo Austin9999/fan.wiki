@@ -53,6 +53,7 @@
 |---------------------|-------------------------------------|-------------------------------------|-------------------------------------|
 | 动态网               | [https://11.15ee.xyz/20](https://11.15ee.xyz/20)   | [https://12.15ee.xyz/20](https://12.15ee.xyz/20)   | [https://13.15ee.xyz/20](https://13.15ee.xyz/20)   |
 | 干净世界             | [https://11.15ee.xyz/1](https://11.15ee.xyz/1)     | [https://12.15ee.xyz/1](https://12.15ee.xyz/1)     | [https://13.15ee.xyz/1](https://13.15ee.xyz/1)     |
+| 禁闻网             | [https://11.15ee.xyz/3](https://11.15ee.xyz/3)     | [https://12.15ee.xyz/3](https://12.15ee.xyz/3)     | [https://13.15ee.xyz/3](https://13.15ee.xyz/3)     |
 | 大纪元新闻网         | [https://11.15ee.xyz/90](https://11.15ee.xyz/90)   | [https://12.15ee.xyz/90](https://12.15ee.xyz/90)   | [https://13.15ee.xyz/90](https://13.15ee.xyz/90)   |
 | 新唐人电视台         | [https://11.15ee.xyz/4](https://11.15ee.xyz/4)     | [https://12.15ee.xyz/4](https://12.15ee.xyz/4)     | [https://13.15ee.xyz/4](https://13.15ee.xyz/4)     |
 | 新唐人直播           | [https://11.15ee.xyz/28](https://11.15ee.xyz/28)   | [https://12.15ee.xyz/28](https://12.15ee.xyz/28)   | [https://13.15ee.xyz/28](https://13.15ee.xyz/28)   |

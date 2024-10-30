@@ -1,4 +1,4 @@
-**北京时间2024年10月29日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
+**北京时间2024年10月30日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 
@@ -62,6 +62,7 @@
 | 美国之音             | [https://11.15ee.xyz/66](https://11.15ee.xyz/66)   | [https://12.15ee.xyz/66](https://12.15ee.xyz/66)   | [https://13.15ee.xyz/66](https://13.15ee.xyz/66)   |
 | 阿波罗新闻网         | [https://11.15ee.xyz/7](https://11.15ee.xyz/7)     | [https://12.15ee.xyz/7](https://12.15ee.xyz/7)     | [https://13.15ee.xyz/7](https://13.15ee.xyz/7)     |
 | 明慧广播修炼故事     | [https://11.15ee.xyz/32](https://11.15ee.xyz/32)   | [https://12.15ee.xyz/32](https://12.15ee.xyz/32)   | [https://13.15ee.xyz/32](https://13.15ee.xyz/32)   |
+| 法轮大法介绍     | [https://11.15ee.xyz/9](https://11.15ee.xyz/9)   | [https://12.15ee.xyz/9](https://12.15ee.xyz/9)   | [https://13.15ee.xyz/9](https://13.15ee.xyz/9)   |
 | 法轮大法书籍         | [https://11.15ee.xyz/99](https://11.15ee.xyz/99)   | [https://12.15ee.xyz/99](https://12.15ee.xyz/99)   | [https://13.15ee.xyz/99](https://13.15ee.xyz/99)   |
 | 自媒体频道汇总1     | [https://11.15ee.xyz/88](https://11.15ee.xyz/88)   | [https://12.15ee.xyz/88](https://12.15ee.xyz/88)   | [https://13.15ee.xyz/88](https://13.15ee.xyz/88)   |
 | 自媒体频道汇总2     | [https://11.15ee.xyz/89](https://11.15ee.xyz/89)   | [https://12.15ee.xyz/89](https://12.15ee.xyz/89)   | [https://13.15ee.xyz/89](https://13.15ee.xyz/89)   |

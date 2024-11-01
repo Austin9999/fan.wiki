@@ -1,4 +1,4 @@
-**北京时间2024年10月30日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
+**北京时间2024年11月1日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 
@@ -51,29 +51,29 @@
 
 | 网站                  | 地址1                                | 地址2                                | 地址3                                |
 |---------------------|-------------------------------------|-------------------------------------|-------------------------------------|
-| 动态网               | [https://i1.15ee.xyz/20](https://i1.15ee.xyz/20)   | [https://i2.15ee.xyz/20](https://i2.15ee.xyz/20)   | [https://i3.15ee.xyz/20](https://i3.15ee.xyz/20)   |
-| 干净世界             | [https://i1.15ee.xyz/1](https://i1.15ee.xyz/1)     | [https://i2.15ee.xyz/1](https://i2.15ee.xyz/1)     | [https://i3.15ee.xyz/1](https://i3.15ee.xyz/1)     |
-| 禁闻网               | [https://i1.15ee.xyz/3](https://i1.15ee.xyz/3)     | [https://i2.15ee.xyz/3](https://i2.15ee.xyz/3)     | [https://i3.15ee.xyz/3](https://i3.15ee.xyz/3)     |
-| 大纪元新闻网         | [https://i1.15ee.xyz/90](https://i1.15ee.xyz/90)   | [https://i2.15ee.xyz/90](https://i2.15ee.xyz/90)   | [https://i3.15ee.xyz/90](https://i3.15ee.xyz/90)   |
-| 新唐人电视台         | [https://i1.15ee.xyz/4](https://i1.15ee.xyz/4)     | [https://i2.15ee.xyz/4](https://i2.15ee.xyz/4)     | [https://i3.15ee.xyz/4](https://i3.15ee.xyz/4)     |
-| 新唐人直播           | [https://i1.15ee.xyz/28](https://i1.15ee.xyz/28)   | [https://i2.15ee.xyz/28](https://i2.15ee.xyz/28)   | [https://i3.15ee.xyz/28](https://i3.15ee.xyz/28)   |
-| 希望之声             | [https://i1.15ee.xyz/6](https://i1.15ee.xyz/6)     | [https://i2.15ee.xyz/6](https://i2.15ee.xyz/6)     | [https://i3.15ee.xyz/6](https://i3.15ee.xyz/6)     |
-| 自由亚洲电台         | [https://i1.15ee.xyz/65](https://i1.15ee.xyz/65)   | [https://i2.15ee.xyz/65](https://i2.15ee.xyz/65)   | [https://i3.15ee.xyz/65](https://i3.15ee.xyz/65)   |
-| 美国之音             | [https://i1.15ee.xyz/66](https://i1.15ee.xyz/66)   | [https://i2.15ee.xyz/66](https://i2.15ee.xyz/66)   | [https://i3.15ee.xyz/66](https://i3.15ee.xyz/66)   |
-| 阿波罗新闻网         | [https://i1.15ee.xyz/7](https://i1.15ee.xyz/7)     | [https://i2.15ee.xyz/7](https://i2.15ee.xyz/7)     | [https://i3.15ee.xyz/7](https://i3.15ee.xyz/7)     |
-| 明慧广播修炼故事     | [https://i1.15ee.xyz/32](https://i1.15ee.xyz/32)   | [https://i2.15ee.xyz/32](https://i2.15ee.xyz/32)   | [https://i3.15ee.xyz/32](https://i3.15ee.xyz/32)   |
-| 法轮大法介绍        | [https://i1.15ee.xyz/9](https://i1.15ee.xyz/9)     | [https://i2.15ee.xyz/9](https://i2.15ee.xyz/9)     | [https://i3.15ee.xyz/9](https://i3.15ee.xyz/9)     |
-| 法轮大法书籍         | [https://i1.15ee.xyz/99](https://i1.15ee.xyz/99)   | [https://i2.15ee.xyz/99](https://i2.15ee.xyz/99)   | [https://i3.15ee.xyz/99](https://i3.15ee.xyz/99)   |
-| 自媒体频道汇总1     | [https://i1.15ee.xyz/88](https://i1.15ee.xyz/88)   | [https://i2.15ee.xyz/88](https://i2.15ee.xyz/88)   | [https://i3.15ee.xyz/88](https://i3.15ee.xyz/88)   |
-| 自媒体频道汇总2     | [https://i1.15ee.xyz/89](https://i1.15ee.xyz/89)   | [https://i2.15ee.xyz/89](https://i2.15ee.xyz/89)   | [https://i3.15ee.xyz/89](https://i3.15ee.xyz/89)   |
-| 三退(退党、团、队)保平安 | [https://i1.15ee.xyz/13](https://i1.15ee.xyz/13)   | [https://i2.15ee.xyz/13](https://i2.15ee.xyz/13)   | [https://i3.15ee.xyz/13](https://i3.15ee.xyz/13)   |
+| 动态网               | [https://i4.15ee.xyz/20](https://i4.15ee.xyz/20)   | [https://i5.15ee.xyz/20](https://i5.15ee.xyz/20)   | [https://i6.15ee.xyz/20](https://i6.15ee.xyz/20)   |
+| 干净世界             | [https://i4.15ee.xyz/1](https://i4.15ee.xyz/1)     | [https://i5.15ee.xyz/1](https://i5.15ee.xyz/1)     | [https://i6.15ee.xyz/1](https://i6.15ee.xyz/1)     |
+| 禁闻网               | [https://i4.15ee.xyz/3](https://i4.15ee.xyz/3)     | [https://i5.15ee.xyz/3](https://i5.15ee.xyz/3)     | [https://i6.15ee.xyz/3](https://i6.15ee.xyz/3)     |
+| 大纪元新闻网         | [https://i4.15ee.xyz/90](https://i4.15ee.xyz/90)   | [https://i5.15ee.xyz/90](https://i5.15ee.xyz/90)   | [https://i6.15ee.xyz/90](https://i6.15ee.xyz/90)   |
+| 新唐人电视台         | [https://i4.15ee.xyz/4](https://i4.15ee.xyz/4)     | [https://i5.15ee.xyz/4](https://i5.15ee.xyz/4)     | [https://i6.15ee.xyz/4](https://i6.15ee.xyz/4)     |
+| 新唐人直播           | [https://i4.15ee.xyz/28](https://i4.15ee.xyz/28)   | [https://i5.15ee.xyz/28](https://i5.15ee.xyz/28)   | [https://i6.15ee.xyz/28](https://i6.15ee.xyz/28)   |
+| 希望之声             | [https://i4.15ee.xyz/6](https://i4.15ee.xyz/6)     | [https://i5.15ee.xyz/6](https://i5.15ee.xyz/6)     | [https://i6.15ee.xyz/6](https://i6.15ee.xyz/6)     |
+| 自由亚洲电台         | [https://i4.15ee.xyz/65](https://i4.15ee.xyz/65)   | [https://i5.15ee.xyz/65](https://i5.15ee.xyz/65)   | [https://i6.15ee.xyz/65](https://i6.15ee.xyz/65)   |
+| 美国之音             | [https://i4.15ee.xyz/66](https://i4.15ee.xyz/66)   | [https://i5.15ee.xyz/66](https://i5.15ee.xyz/66)   | [https://i6.15ee.xyz/66](https://i6.15ee.xyz/66)   |
+| 阿波罗新闻网         | [https://i4.15ee.xyz/7](https://i4.15ee.xyz/7)     | [https://i5.15ee.xyz/7](https://i5.15ee.xyz/7)     | [https://i6.15ee.xyz/7](https://i6.15ee.xyz/7)     |
+| 明慧广播修炼故事     | [https://i4.15ee.xyz/32](https://i4.15ee.xyz/32)   | [https://i5.15ee.xyz/32](https://i5.15ee.xyz/32)   | [https://i6.15ee.xyz/32](https://i6.15ee.xyz/32)   |
+| 法轮大法介绍        | [https://i4.15ee.xyz/9](https://i4.15ee.xyz/9)     | [https://i5.15ee.xyz/9](https://i5.15ee.xyz/9)     | [https://i6.15ee.xyz/9](https://i6.15ee.xyz/9)     |
+| 法轮大法书籍         | [https://i4.15ee.xyz/99](https://i4.15ee.xyz/99)   | [https://i5.15ee.xyz/99](https://i5.15ee.xyz/99)   | [https://i6.15ee.xyz/99](https://i6.15ee.xyz/99)   |
+| 自媒体频道汇总1     | [https://i4.15ee.xyz/88](https://i4.15ee.xyz/88)   | [https://i5.15ee.xyz/88](https://i5.15ee.xyz/88)   | [https://i6.15ee.xyz/88](https://i6.15ee.xyz/88)   |
+| 自媒体频道汇总2     | [https://i4.15ee.xyz/89](https://i4.15ee.xyz/89)   | [https://i5.15ee.xyz/89](https://i5.15ee.xyz/89)   | [https://i6.15ee.xyz/89](https://i6.15ee.xyz/89)   |
+| 三退(退党、团、队)保平安 | [https://i4.15ee.xyz/13](https://i4.15ee.xyz/13)   | [https://i5.15ee.xyz/13](https://i5.15ee.xyz/13)   | [https://i6.15ee.xyz/13](https://i6.15ee.xyz/13)   |
 
 
 | 平台         | 链接                                                                                   |
 |--------------|----------------------------------------------------------------------------------------|
-| 中国禁片     | [https://f1.589643.xyz/tcxs/cjp.html](https://f1.589643.xyz/tcxs/cjp.html) |
-| 新唐人电视台     | [https://f1.589643.xyz/tcxs/cnd.html](https://f1.589643.xyz/tcxs/cnd.html) |
-| 大纪元时报     | [https://f1.589643.xyz/tcxs/cet.html](https://f1.589643.xyz/tcxs/cet.html) |
+| 中国禁片     | [https://f2.589643.xyz/tcxs/cjp.html](https://f2.589643.xyz/tcxs/cjp.html) |
+| 新唐人电视台     | [https://f2.589643.xyz/tcxs/cnd.html](https://f2.589643.xyz/tcxs/cnd.html) |
+| 大纪元时报     | [https://f2.589643.xyz/tcxs/cet.html](https://f2.589643.xyz/tcxs/cet.html) |
 | YouTube/网站导航 | [https://10.356966.xyz/aaabbbccc/](https://10.356966.xyz/aaabbbccc/)               |
 | 天潮信使     | [https://s3.us-east-1.amazonaws.com/xinshi/cleft.html](https://s3.us-east-1.amazonaws.com/xinshi/cleft.html) |
 

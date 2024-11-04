@@ -1,4 +1,4 @@
-**北京时间2024年11月1日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
+**北京时间2024年11月4日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 
@@ -13,15 +13,15 @@
 
 - [关于台湾的5大真相](https://gitlab.com/Aileen5/free/-/raw/main/tw.mp4)
 
-- [法轮大法创始人发表《为什么会有人类》](https://i4.15ee.xyz/60)
+- [法轮大法创始人发表《为什么会有人类》](https://244014.xyz/60)
 
-- [历史真相系列纪录片《九评》](https://i4.15ee.xyz/101)
+- [历史真相系列纪录片《九评》](https://244014.xyz/101)
 
 - [飞天大学教授章天亮博士谈另类避疫方法](https://txsw.xyz/freedom/avoid.mp4)
 
-- [北宋预言《梅花诗》](https://i4.15ee.xyz/63)
+- [北宋预言《梅花诗》](https://244014.xyz/63)
 
-- [贵州藏字石](https://i4.15ee.xyz/106)
+- [贵州藏字石](https://244014.xyz/106)
 
 **◆ 翻墙软件下载**
 
@@ -47,29 +47,29 @@
 
 **◆ 直翻海外站点**
 
-| 网站                  | 地址1                                | 地址2                                | 地址3                                |
-|---------------------|-------------------------------------|-------------------------------------|-------------------------------------|
-| 动态网               | [https://i4.15ee.xyz/20](https://i4.15ee.xyz/20)   | [https://i5.15ee.xyz/20](https://i5.15ee.xyz/20)   | [https://i6.15ee.xyz/20](https://i6.15ee.xyz/20)   |
-| 干净世界             | [https://i4.15ee.xyz/1](https://i4.15ee.xyz/1)     | [https://i5.15ee.xyz/1](https://i5.15ee.xyz/1)     | [https://i6.15ee.xyz/1](https://i6.15ee.xyz/1)     |
-| 禁闻网               | [https://i4.15ee.xyz/3](https://i4.15ee.xyz/3)     | [https://i5.15ee.xyz/3](https://i5.15ee.xyz/3)     | [https://i6.15ee.xyz/3](https://i6.15ee.xyz/3)     |
-| 大纪元新闻网         | [https://i4.15ee.xyz/90](https://i4.15ee.xyz/90)   | [https://i5.15ee.xyz/90](https://i5.15ee.xyz/90)   | [https://i6.15ee.xyz/90](https://i6.15ee.xyz/90)   |
-| 新唐人电视台         | [https://i4.15ee.xyz/4](https://i4.15ee.xyz/4)     | [https://i5.15ee.xyz/4](https://i5.15ee.xyz/4)     | [https://i6.15ee.xyz/4](https://i6.15ee.xyz/4)     |
-| 新唐人直播           | [https://i4.15ee.xyz/28](https://i4.15ee.xyz/28)   | [https://i5.15ee.xyz/28](https://i5.15ee.xyz/28)   | [https://i6.15ee.xyz/28](https://i6.15ee.xyz/28)   |
-| 希望之声             | [https://i4.15ee.xyz/6](https://i4.15ee.xyz/6)     | [https://i5.15ee.xyz/6](https://i5.15ee.xyz/6)     | [https://i6.15ee.xyz/6](https://i6.15ee.xyz/6)     |
-| 自由亚洲电台         | [https://i4.15ee.xyz/65](https://i4.15ee.xyz/65)   | [https://i5.15ee.xyz/65](https://i5.15ee.xyz/65)   | [https://i6.15ee.xyz/65](https://i6.15ee.xyz/65)   |
-| 美国之音             | [https://i4.15ee.xyz/66](https://i4.15ee.xyz/66)   | [https://i5.15ee.xyz/66](https://i5.15ee.xyz/66)   | [https://i6.15ee.xyz/66](https://i6.15ee.xyz/66)   |
-| 阿波罗新闻网         | [https://i4.15ee.xyz/7](https://i4.15ee.xyz/7)     | [https://i5.15ee.xyz/7](https://i5.15ee.xyz/7)     | [https://i6.15ee.xyz/7](https://i6.15ee.xyz/7)     |
-| 明慧广播修炼故事     | [https://i4.15ee.xyz/32](https://i4.15ee.xyz/32)   | [https://i5.15ee.xyz/32](https://i5.15ee.xyz/32)   | [https://i6.15ee.xyz/32](https://i6.15ee.xyz/32)   |
-| 法轮大法介绍        | [https://i4.15ee.xyz/9](https://i4.15ee.xyz/9)     | [https://i5.15ee.xyz/9](https://i5.15ee.xyz/9)     | [https://i6.15ee.xyz/9](https://i6.15ee.xyz/9)     |
-| 法轮大法书籍         | [https://i4.15ee.xyz/99](https://i4.15ee.xyz/99)   | [https://i5.15ee.xyz/99](https://i5.15ee.xyz/99)   | [https://i6.15ee.xyz/99](https://i6.15ee.xyz/99)   |
-| 自媒体频道汇总1     | [https://i4.15ee.xyz/88](https://i4.15ee.xyz/88)   | [https://i5.15ee.xyz/88](https://i5.15ee.xyz/88)   | [https://i6.15ee.xyz/88](https://i6.15ee.xyz/88)   |
-| 自媒体频道汇总2     | [https://i4.15ee.xyz/89](https://i4.15ee.xyz/89)   | [https://i5.15ee.xyz/89](https://i5.15ee.xyz/89)   | [https://i6.15ee.xyz/89](https://i6.15ee.xyz/89)   |
-| 三退(退党、团、队)保平安 | [https://i4.15ee.xyz/13](https://i4.15ee.xyz/13)   | [https://i5.15ee.xyz/13](https://i5.15ee.xyz/13)   | [https://i6.15ee.xyz/13](https://i6.15ee.xyz/13)   |
+| 网站                  | 地址1                                |
+|---------------------|-------------------------------------|
+| 动态网               | [https://244014.xyz/20](https://244014.xyz/20)   |
+| 干净世界             | [https://244014.xyz/1](https://244014.xyz/1)     |
+| 禁闻网               | [https://244014.xyz/3](https://244014.xyz/3)     |
+| 大纪元新闻网         | [https://244014.xyz/90](https://244014.xyz/90)   |
+| 新唐人电视台         | [https://244014.xyz/4](https://244014.xyz/4)     |
+| 新唐人直播           | [https://244014.xyz/28](https://244014.xyz/28)   |
+| 希望之声             | [https://244014.xyz/6](https://244014.xyz/6)     |
+| 自由亚洲电台         | [https://244014.xyz/65](https://244014.xyz/65)   |
+| 美国之音             | [https://244014.xyz/66](https://244014.xyz/66)   |
+| 阿波罗新闻网         | [https://244014.xyz/7](https://244014.xyz/7)     |
+| 明慧广播修炼故事     | [https://244014.xyz/32](https://244014.xyz/32)   |
+| 法轮大法介绍        | [https://244014.xyz/9](https://244014.xyz/9)     |
+| 法轮大法书籍         | [https://244014.xyz/99](https://244014.xyz/99)   |
+| 自媒体频道汇总1     | [https://244014.xyz/88](https://244014.xyz/88)   |
+| 自媒体频道汇总2     | [https://244014.xyz/89](https://244014.xyz/89)   |
+| 三退(退党、团、队)保平安 | [https://244014.xyz/13](https://244014.xyz/13)   |
 
 
 | 平台         | 链接                                                                                   |
 |--------------|----------------------------------------------------------------------------------------|
-| 中国禁片     | [https://s3.us-east-1.amazonaws.com/tcxs/cjp.html](https://s3.us-east-1.amazonaws.com/tcxs/cjp.html) |
+| 中国禁片     | [https://s3.us-east-1.amazonaws.com/tcxs/jp-zysw.html](https://s3.us-east-1.amazonaws.com/tcxs/jp-zysw.html) |
 | 新唐人电视台     | [https://s3.us-east-1.amazonaws.com/tcxs/cnd.html](https://s3.us-east-1.amazonaws.com/tcxs/cnd.html) |
 | 大纪元时报     | [https://s3.us-east-1.amazonaws.com/tcxs/cet.html](https://s3.us-east-1.amazonaws.com/tcxs/cet.html) |
 | YouTube/网站导航 | [https://10.356966.xyz/aaabbbccc/](https://10.356966.xyz/aaabbbccc/)               |

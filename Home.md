@@ -67,13 +67,14 @@
 | 三退(退党、团、队)保平安 | [https://244014.xyz/13](https://244014.xyz/13)   |
 
 
+
 | 平台         | 链接                                                                                   |
 |--------------|----------------------------------------------------------------------------------------|
 | 中国禁片     | [https://s3.us-east-1.amazonaws.com/tcxs/jp-zysw.html](https://s3.us-east-1.amazonaws.com/tcxs/jp-zysw.html) |
 | 新唐人电视台     | [https://s3.us-east-1.amazonaws.com/tcxs/cnd.html](https://s3.us-east-1.amazonaws.com/tcxs/cnd.html) |
 | 大纪元时报     | [https://s3.us-east-1.amazonaws.com/tcxs/cet.html](https://s3.us-east-1.amazonaws.com/tcxs/cet.html) |
-| YouTube/网站导航 | [https://10.356966.xyz/aaabbbccc/](https://10.356966.xyz/aaabbbccc/)               |
 | 天潮信使     | [https://s3.us-east-1.amazonaws.com/xinshi/cleft.html](https://s3.us-east-1.amazonaws.com/xinshi/cleft.html) |
+| YouTube/网站导航 | [https://1.4qq.xyz/aaabbbccc/](https://1.4qq.xyz/aaabbbccc/)               |
 
 [三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)
 

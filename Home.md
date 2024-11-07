@@ -1,4 +1,4 @@
-**北京时间2024年11月6日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
+**北京时间2024年11月7日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
 
 备用地址：https://gitlab.com/beautygirl/fan/-/wikis/fan
 
@@ -67,11 +67,12 @@
 | 三退(退党、团、队)保平安 | [https://fan.340193.xyz/13](https://fan.340193.xyz/13)   |
 
 
-
 | 平台         | 链接                                                                                   |
 |--------------|----------------------------------------------------------------------------------------|
 | 中国禁片     | [https://s3.us-east-1.amazonaws.com/tcxs/jp-zysw.html](https://s3.us-east-1.amazonaws.com/tcxs/jp-zysw.html) |
-| 新唐人电视台     | [https://s3.us-east-1.amazonaws.com/tcxs/cnd.html](https://s3.us-east-1.amazonaws.com/tcxs/cnd.html) |
+| 新唐人电视台   | [https://s3.us-east-1.amazonaws.com/tcxs/cnd.html](https://s3.us-east-1.amazonaws.com/tcxs/cnd.html) |
+| 阿波罗新闻网    | [https://s3.us-east-1.amazonaws.com/tcxs/cab.html](https://s3.us-east-1.amazonaws.com/tcxs/cab.html) |
+| 希望之声     | [https://s3.us-east-1.amazonaws.com/tcxs/chp.html](https://s3.us-east-1.amazonaws.com/tcxs/chp.html) |
 | 大纪元时报     | [https://s3.us-east-1.amazonaws.com/tcxs/cet.html](https://s3.us-east-1.amazonaws.com/tcxs/cet.html) |
 | 天潮信使     | [https://s3.us-east-1.amazonaws.com/xinshi/cleft.html](https://s3.us-east-1.amazonaws.com/xinshi/cleft.html) |
 | YouTube/网站导航 | [https://1.4qq.xyz/aaabbbccc/](https://1.4qq.xyz/aaabbbccc/)               |

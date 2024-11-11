@@ -64,7 +64,7 @@
 | 法轮大法书籍         | [https://fan.627482.xyz/99](https://fan.627482.xyz/99)   |
 | 自媒体频道汇总1     | [https://fan.627482.xyz/88](https://fan.627482.xyz/88)   |
 | 自媒体频道汇总2     | [https://fan.627482.xyz/89](https://fan.627482.xyz/89)   |
-| 三退(退党、团、队)保平安 | [https://fan.627482.xyz/13](https://fan.627482.xyz/13)   |
+| 三退保平安 | [https://fan.627482.xyz/13](https://fan.627482.xyz/13)   |
 
 
 | 平台         | 链接                                                                                   |

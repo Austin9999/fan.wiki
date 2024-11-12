@@ -63,7 +63,6 @@
 | 美国之音             | [https://fan.582281.xyz/66](https://fan.582281.xyz/66)   |
 | 阿波罗新闻网         | [https://fan.582281.xyz/7](https://fan.582281.xyz/7)     |
 | 明慧广播修炼故事     | [https://fan.582281.xyz/32](https://fan.582281.xyz/32)   |
-| 法轮大法介绍        | [https://fan.582281.xyz/9](https://fan.582281.xyz/9)     |
 | 法轮大法书籍         | [https://fan.582281.xyz/99](https://fan.582281.xyz/99)   |
 | 自媒体频道汇总1     | [https://fan.582281.xyz/88](https://fan.582281.xyz/88)   |
 | 自媒体频道汇总2     | [https://fan.582281.xyz/89](https://fan.582281.xyz/89)   |

@@ -63,8 +63,6 @@
 | 自由亚洲电台         | [https://fan.982255.xyz/65](https://fan.982255.xyz/65)   |
 | 美国之音             | [https://fan.982255.xyz/66](https://fan.982255.xyz/66)   |
 | 阿波罗新闻网         | [https://fan.982255.xyz/7](https://fan.982255.xyz/7)     |
-| 明慧广播修炼故事     | [https://fan.982255.xyz/32](https://fan.982255.xyz/32)   |
-| 法轮大法书籍         | [https://fan.982255.xyz/99](https://fan.982255.xyz/99)   |
 | 自媒体频道汇总1     | [https://fan.982255.xyz/88](https://fan.982255.xyz/88)   |
 | 自媒体频道汇总2     | [https://fan.982255.xyz/89](https://fan.582982255281.xyz/89)   |
 | 三退保平安 | [https://fan.982255.xyz/13](https://fan.982255.xyz/13)   |

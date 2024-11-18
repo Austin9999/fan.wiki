@@ -16,15 +16,15 @@
 
 - [关于台湾的5大真相](https://gitlab.com/Aileen5/free/-/raw/main/tw.mp4)
 
-- [法轮大法创始人发表《为什么会有人类》](https://fan.982255.xyz/60)
+- [法轮大法创始人发表《为什么会有人类》](https://fan.715704.xyz/60)
 
-- [历史真相系列纪录片《九评》](https://fan.982255.xyz/101)
+- [历史真相系列纪录片《九评》](https://fan.715704.xyz/101)
 
 - [飞天大学教授章天亮博士谈另类避疫方法](https://txsw.xyz/freedom/avoid.mp4)
 
-- [北宋预言《梅花诗》](https://fan.982255.xyz/63)
+- [北宋预言《梅花诗》](https://fan.715704.xyz/63)
 
-- [贵州藏字石](https://fan.982255.xyz/106)
+- [贵州藏字石](https://fan.715704.xyz/106)
 
 **◆ 翻墙软件下载**
 
@@ -51,21 +51,22 @@
 **◆ 直翻海外站点**
 
 
+
 | 网站                  | 地址1                                |
 |---------------------|-------------------------------------|
-| 动态网               | [https://fan.982255.xyz/20](https://fan.982255.xyz/20)   |
-| 干净世界             | [https://fan.982255.xyz/1](https://fan.982255.xyz/1)     |
-| 禁闻网               | [https://fan.982255.xyz/3](https://fan.982255.xyz/3)     |
-| 大纪元新闻网         | [https://fan.982255.xyz/90](https://fan.982255.xyz/90)   |
-| 新唐人电视台         | [https://fan.982255.xyz/4](https://fan.982255.xyz/4)     |
-| 新唐人直播           | [https://fan.982255.xyz/28](https://fan.982255.xyz/28)   |
-| 希望之声             | [https://fan.982255.xyz/6](https://fan.982255.xyz/6)     |
-| 自由亚洲电台         | [https://fan.982255.xyz/65](https://fan.982255.xyz/65)   |
-| 美国之音             | [https://fan.982255.xyz/66](https://fan.982255.xyz/66)   |
-| 阿波罗新闻网         | [https://fan.982255.xyz/7](https://fan.982255.xyz/7)     |
-| 自媒体频道汇总1     | [https://fan.982255.xyz/88](https://fan.982255.xyz/88)   |
-| 自媒体频道汇总2     | [https://fan.982255.xyz/89](https://fan.582982255281.xyz/89)   |
-| 三退保平安 | [https://fan.982255.xyz/13](https://fan.982255.xyz/13)   |
+| 动态网               | [https://fan.715704.xyz/20](https://fan.715704.xyz/20)   |
+| 干净世界             | [https://fan.715704.xyz/1](https://fan.715704.xyz/1)     |
+| 禁闻网               | [https://fan.715704.xyz/3](https://fan.715704.xyz/3)     |
+| 大纪元新闻网         | [https://fan.715704.xyz/90](https://fan.715704.xyz/90)   |
+| 新唐人电视台         | [https://fan.715704.xyz/4](https://fan.715704.xyz/4)     |
+| 新唐人直播           | [https://fan.715704.xyz/28](https://fan.715704.xyz/28)   |
+| 希望之声             | [https://fan.715704.xyz/6](https://fan.715704.xyz/6)     |
+| 自由亚洲电台         | [https://fan.715704.xyz/65](https://fan.715704.xyz/65)   |
+| 美国之音             | [https://fan.715704.xyz/66](https://fan.715704.xyz/66)   |
+| 阿波罗新闻网         | [https://fan.715704.xyz/7](https://fan.715704.xyz/7)     |
+| 自媒体频道汇总1     | [https://fan.715704.xyz/88](https://fan.715704.xyz/88)   |
+| 自媒体频道汇总2     | [https://fan.715704.xyz/89](https://fan.715704.xyz/89)   |
+| 三退保平安 | [https://fan.715704.xyz/13](https://fan.715704.xyz/13)   |
 |[三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) |   |
 
 | 平台         | 链接                                                                                   |

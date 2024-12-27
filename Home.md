@@ -1,4 +1,4 @@
-**北京时间2024年12月11日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
+**北京时间2024年12月28日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
 
 | 备用更新地址 | 网址 | 备注 |
 | -------- | ---- | ---- |
@@ -79,8 +79,8 @@
 | 希望之声     | [https://s3.us-east-1.amazonaws.com/tcxs/chp.html](https://s3.us-east-1.amazonaws.com/tcxs/chp.html) |
 | 大纪元时报     | [https://s3.us-east-1.amazonaws.com/tcxs/cet.html](https://s3.us-east-1.amazonaws.com/tcxs/cet.html) |
 | 天潮信使     | [https://s3.us-east-1.amazonaws.com/xinshi/cleft.html](https://s3.us-east-1.amazonaws.com/xinshi/cleft.html) |
-| YouTube/网站导航 | [https://ytb.243441.xyz/aaabbbccc/](https://ytb.243441.xyz/aaabbbccc/)               |
+| YouTube/网站导航 | [https://ytb.720948.xyz/aaabbbccc/](https://ytb.720948.xyz/aaabbbccc/)               |
 
 ***
 
-有问题可以发邮件至海外邮箱zhifan999@proton.me。
+有问题可以发邮件至海外邮箱zhifan999@proton.me

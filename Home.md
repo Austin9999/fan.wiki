@@ -79,7 +79,7 @@
 | 希望之声     | [https://s3.us-east-1.amazonaws.com/tcxs/chp.html](https://s3.us-east-1.amazonaws.com/tcxs/chp.html) |
 | 大纪元时报     | [https://s3.us-east-1.amazonaws.com/tcxs/cet.html](https://s3.us-east-1.amazonaws.com/tcxs/cet.html) |
 | 天潮信使     | [https://s3.us-east-1.amazonaws.com/xinshi/cleft.html](https://s3.us-east-1.amazonaws.com/xinshi/cleft.html) |
-| YouTube/网站导航 | [https://fan.668061.xyz/aaabbbccc/](https://fan.668061.xyz/aaabbbccc/)               |
+| YouTube/网站导航 | [https://fan.644283.xyz/aaabbbccc/](https://fan.644283.xyz/aaabbbccc/)               |
 
 ***
 

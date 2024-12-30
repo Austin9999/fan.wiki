@@ -1,4 +1,4 @@
-**北京时间2024年12月29日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
+**北京时间2024年12月30日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
 
 | 备用更新地址 | 网址 | 备注 |
 | -------- | ---- | ---- |
@@ -16,17 +16,17 @@
 
 - [关于台湾的5大真相](https://gitlab.com/Aileen5/free/-/raw/main/tw.mp4)
 
-- [法轮大法创始人发表《为什么会有人类》](https://fan1.811448.xyz/60)
+- [法轮大法创始人发表《为什么会有人类》](https://fan1.326438.xyz/60)
 
 - [2025神韵晚会预告片](https://3580215.xyz/freedom/SY25_30sA_HD_CHN_General_CBC.mp4)
 
-- [历史真相系列纪录片《九评》](https://fan1.811448.xyz/101)
+- [历史真相系列纪录片《九评》](https://fan1.326438.xyz/101)
 
 - [飞天大学教授章天亮博士谈另类避疫方法](https://txsw.xyz/freedom/avoid.mp4)
 
-- [北宋预言《梅花诗》](https://fan1.811448.xyz/63)
+- [北宋预言《梅花诗》](https://fan1.326438.xyz/63)
 
-- [贵州藏字石](https://fan1.811448.xyz/106)
+- [贵州藏字石](https://fan1.326438.xyz/106)
 
 **◆ 翻墙软件下载**
 
@@ -56,19 +56,19 @@
 
 | 网站                  | 地址1                                |
 |---------------------|-------------------------------------|
-| 动态网               | [https://fan1.811448.xyz/20](https://fan1.811448.xyz/20)   |
-| 干净世界             | [https://fan1.811448.xyz/1](https://fan1.811448.xyz/1)     |
-| 禁闻网               | [https://fan1.811448.xyz/3](https://fan1.811448.xyz/3)     |
-| 大纪元新闻网         | [https://fan1.811448.xyz/90](https://fan1.811448.xyz/90)   |
-| 新唐人电视台         | [https://fan1.811448.xyz/4](https://fan1.811448.xyz/4)     |
-| 新唐人直播           | [https://fan1.811448.xyz/28](https://fan1.811448.xyz/28)   |
-| 希望之声             | [https://fan1.811448.xyz/6](https://fan1.811448.xyz/6)     |
-| 自由亚洲电台         | [https://fan1.811448.xyz/65](https://fan1.811448.xyz/65)   |
-| 美国之音             | [https://fan1.811448.xyz/66](https://fan1.811448.xyz/66)   |
-| 阿波罗新闻网         | [https://fan1.811448.xyz/7](https://fan1.811448.xyz/7)     |
-| 自媒体频道汇总1     | [https://fan1.811448.xyz/88](https://fan1.811448.xyz/88)   |
-| 自媒体频道汇总2     | [https://fan1.811448.xyz/89](https://fan1.811448.xyz/89)   |
-| 三退保平安 | [https://fan1.811448.xyz/13](https://fan1.811448.xyz/13)   |
+| 动态网               | [https://fan1.326438.xyz/20](https://fan1.326438.xyz/20)   |
+| 干净世界             | [https://fan1.326438.xyz/1](https://fan1.326438.xyz/1)     |
+| 禁闻网               | [https://fan1.326438.xyz/3](https://fan1.326438.xyz/3)     |
+| 大纪元新闻网         | [https://fan1.326438.xyz/90](https://fan1.326438.xyz/90)   |
+| 新唐人电视台         | [https://fan1.326438.xyz/4](https://fan1.326438.xyz/4)     |
+| 新唐人直播           | [https://fan1.326438.xyz/28](https://fan1.326438.xyz/28)   |
+| 希望之声             | [https://fan1.326438.xyz/6](https://fan1.326438.xyz/6)     |
+| 自由亚洲电台         | [https://fan1.326438.xyz/65](https://fan1.326438.xyz/65)   |
+| 美国之音             | [https://fan1.326438.xyz/66](https://fan1.326438.xyz/66)   |
+| 阿波罗新闻网         | [https://fan1.326438.xyz/7](https://fan1.326438.xyz/7)     |
+| 自媒体频道汇总1     | [https://fan1.326438.xyz/88](https://fan1.326438.xyz/88)   |
+| 自媒体频道汇总2     | [https://fan1.326438.xyz/89](https://fan1.326438.xyz/89)   |
+| 三退保平安 | [https://fan1.326438.xyz/13](https://fan1.326438.xyz/13)   |
 |[三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) |   |
 
 | 平台         | 链接                                                                                   |

@@ -3,7 +3,7 @@
 | 备用更新地址 | 网址 | 备注 |
 | -------- | ---- | ---- |
 | 地址1 | [https://gitlab.com/beautygirl/fan/-/wikis/fan](https://gitlab.com/beautygirl/fan/-/wikis/fan) | 建议保存 |
-| 地址2 | [https://2git.xyz/Austin9999/fan/wiki ](https://2git.xyz/Austin9999/fan/wiki ) | 建议保存 |
+| 地址2 | [https://4git.xyz/Austin9999/fan/wiki ](https://2git.xyz/Austin9999/fan/wiki ) | 建议保存 |
 | 地址3 | [https://s3.us-east-1.amazonaws.com/zhifan/kxsw.html](https://s3.us-east-1.amazonaws.com/zhifan/kxsw.html) | 长效，建议保存 |
 
 ***

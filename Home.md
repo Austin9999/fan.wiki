@@ -8,7 +8,7 @@
 
 ***
 
-**真相视频推荐**：
+**视频推荐**：
 
 - [1989六四事件:广场备忘录-BBC News 中文](https://gitlab.com/Aileen5/free/-/raw/main/gc.mp4)
 

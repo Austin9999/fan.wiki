@@ -32,7 +32,7 @@
 
 **◆ 翻墙软件下载**
 
-☆ 翻墙浏览器 Supermium ：[免费下载](https://d2.freessr2.xyz/Supermium126_AllNew_2025.2.8.7z) 
+☆ 翻墙浏览器 Supermium ：[免费下载](https://1556413.xyz/Supermium126_AllNew_2025.2.8.7z) 
 
 适合Win7、Win8、Win10、Win11系统：压缩包名称：Supermium126_AllNew_2025.2.8.7z，文件大小：199.93M
 

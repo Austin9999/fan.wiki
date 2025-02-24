@@ -1,9 +1,9 @@
-**北京时间2025年2月20日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
+**北京时间2025年2月24日更新。不管是电脑还是手机，推荐使用谷歌浏览器或火狐浏览器。国产浏览器可能会屏蔽直翻网址。**
 
 | 备用更新地址 | 网址 | 备注 |
 | -------- | ---- | ---- |
 | 地址1 | [https://gitlab.com/beautygirl/fan/-/wikis/fan](https://gitlab.com/beautygirl/fan/-/wikis/fan) | 建议保存 |
-| 地址2 | [https://8978879.xyz/Austin9999/fan/wiki ](https://8978879.xyz/Austin9999/fan/wiki ) | 建议保存 |
+| 地址2 | [https://9809789.xyz/Austin9999/fan/wiki ](https://9809789.xyz/Austin9999/fan/wiki ) | 建议保存 |
 | 地址3 | [https://s3.us-east-1.amazonaws.com/zhifan/kxsw.html](https://s3.us-east-1.amazonaws.com/zhifan/kxsw.html) | 长效，建议保存 |
 
 ***

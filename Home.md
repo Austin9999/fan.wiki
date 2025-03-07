@@ -34,9 +34,9 @@
 
 **◆ 翻墙软件下载**
 
-☆ 翻墙浏览器 Supermium ：[免费下载](https://1556413.xyz/Supermium126_AllNew_2025.2.8.7z) 
+☆ 翻墙浏览器 Supermium ：[免费下载](https://1556413.xyz/Supermium126_AllNew_2025.3.7.7z) 
 
-适合Win7、Win8、Win10、Win11系统：压缩包名称：Supermium126_AllNew_2025.2.8.7z，文件大小：199.93M
+适合Win7、Win8、Win10、Win11系统：压缩包名称：Supermium126_AllNew_2025.3.7.7z，文件大小：198.94M
 
 使用方法：下载后解压，按文件夹里面的《使用说明（必看）》操作。不好用的时候记得按照使用说明更新一下ip。
 

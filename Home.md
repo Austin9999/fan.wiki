@@ -10,6 +10,30 @@
 
 ***
 
+🌐 浏览器推荐
+
+建议使用 **谷歌浏览器** 或 **火狐浏览器**，国产浏览器可能屏蔽直翻网址。
+
+**📱 安卓版下载**
+
+- [安卓谷歌135](https://1556413.xyz/google-chrome-135-0-7049-100.apk)（需 Android 8.0 或更高版本）
+
+- [安卓火狐137](https://1556413.xyz/firefox-137-0.apk)（需 Android 5.0 或更高版本）
+
+**📱 苹果手机用户**
+
+- 请在 App Store 商店下载。
+
+**💻 电脑版下载**
+
+- [Windows谷歌136](https://edgedl.me.gvt1.com/edgedl/release2/chrome/mjku4bnxbbbb6a7tn4n2lxpzaa_136.0.7103.49/136.0.7103.49_chrome_installer.exe)（需 Win 10/11 系统 ）
+
+- [Windows谷歌109](https://edgedl.me.gvt1.com/edgedl/release2/chrome/acihtkcueyye3ymoj2afvv7ulzxa_109.0.5414.120/109.0.5414.120_chrome_installer.exe)（需 Win 7/8 系统 ）
+
+- [Mac谷歌136](https://edgedl.me.gvt1.com/edgedl/release2/chrome/dz4uae22obgiqcnhey5k6wspvu_136.0.7103.49/GoogleChrome-136.0.7103.49.dmg)（ARM64 / X64 通用 ）
+
+***
+
 **📺 视频推荐**：
 
 - [1989六四事件:广场备忘录-BBC News 中文](https://gitlab.com/Aileen5/free/-/raw/main/gc.mp4)
@@ -57,28 +81,6 @@
 ☆ 自由门安卓VPN1.5-测试1：[下载](https://1556413.xyz/fgvpn15b1.1.apk)
 
 **🌐 直翻海外站点**
-
-🌐 浏览器推荐
-
-建议使用 **谷歌浏览器** 或 **火狐浏览器**，国产浏览器可能屏蔽直翻网址。
-
-**📱 安卓版下载**
-
-- [安卓谷歌133](https://1556413.xyz/google-chrome-133-0-6943-121.apk)（需 Android 8.0 或更高版本）
-
-- [安卓火狐135](https://1556413.xyz/firefox-135-0-1.apk)（需 Android 5.0 或更高版本）
-
-**📱 苹果手机用户**
-
-- 请在 App Store 商店下载。
-
-**💻 电脑版下载**
-
-- [Windows谷歌136](https://edgedl.me.gvt1.com/edgedl/release2/chrome/mjku4bnxbbbb6a7tn4n2lxpzaa_136.0.7103.49/136.0.7103.49_chrome_installer.exe)（需 Win 10/11 系统 ）
-
-- [Windows谷歌109](https://edgedl.me.gvt1.com/edgedl/release2/chrome/acihtkcueyye3ymoj2afvv7ulzxa_109.0.5414.120/109.0.5414.120_chrome_installer.exe)（需 Win 7/8 系统 ）
-
-- [Mac谷歌136](https://edgedl.me.gvt1.com/edgedl/release2/chrome/dz4uae22obgiqcnhey5k6wspvu_136.0.7103.49/GoogleChrome-136.0.7103.49.dmg)（ARM64 / X64 通用 ）
 
 | 网站                  | 地址1                                |
 |---------------------|-------------------------------------|

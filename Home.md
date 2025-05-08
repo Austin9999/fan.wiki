@@ -1,4 +1,4 @@
-**北京时间2025年5月3日更新。**
+**北京时间2025年5月8日更新。**
 
 ***
 
@@ -111,7 +111,7 @@
 | 希望之声     | [https://s3.us-east-1.amazonaws.com/tcxs/chp.html](https://s3.us-east-1.amazonaws.com/tcxs/chp.html) |
 | 大纪元时报     | [https://s3.us-east-1.amazonaws.com/tcxs/cet.html](https://s3.us-east-1.amazonaws.com/tcxs/cet.html) |
 | 天潮信使     | [https://s3.us-east-1.amazonaws.com/xinshi/cleft.html](https://s3.us-east-1.amazonaws.com/xinshi/cleft.html) |
-| YouTube/网站导航 | [https://fan.164292.xyz/Alvin9999/](https://fan.164292.xyz/Alvin9999/)               |
+| YouTube/网站导航 | [https://fan2.164292.xyz/Alvin9999/](https://fan2.164292.xyz/Alvin9999/)               |
 
 ***
 

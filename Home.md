@@ -1,4 +1,4 @@
-**北京时间2025年5月11日更新。**
+**北京时间2025年5月12日更新。**
 
 ***
 
@@ -103,14 +103,15 @@
 | 三退保平安（化名也可以）  | [https://fan1.899639.xyz/13](https://fan1.899639.xyz/13)   |
 |[三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) |   |
 
+
 | 平台         | 链接                                                                                   |
 |--------------|----------------------------------------------------------------------------------------|
-| 中国禁片     | [https://s3.us-east-1.amazonaws.com/tcxs/jp-zysw.html](https://s3.us-east-1.amazonaws.com/tcxs/jp-zysw.html) |
-| 新唐人电视台   | [https://s3.us-east-1.amazonaws.com/tcxs/cnd.html](https://s3.us-east-1.amazonaws.com/tcxs/cnd.html) |
-| 阿波罗新闻网    | [https://s3.us-east-1.amazonaws.com/tcxs/cab.html](https://s3.us-east-1.amazonaws.com/tcxs/cab.html) |
-| 希望之声     | [https://s3.us-east-1.amazonaws.com/tcxs/chp.html](https://s3.us-east-1.amazonaws.com/tcxs/chp.html) |
-| 大纪元时报     | [https://s3.us-east-1.amazonaws.com/tcxs/cet.html](https://s3.us-east-1.amazonaws.com/tcxs/cet.html) |
-| 天潮信使     | [https://s3.us-east-1.amazonaws.com/xinshi/cleft.html](https://s3.us-east-1.amazonaws.com/xinshi/cleft.html) |
+| 中国禁片     | [https://s3.us-west-1.amazonaws.com/tc-vn/jp-zysw.html](https://s3.us-west-1.amazonaws.com/tc-vn/jp-zysw.html) |
+| 新唐人电视台   | [https://s3.us-west-1.amazonaws.com/tc-vn/cnd.html](https://s3.us-west-1.amazonaws.com/tc-vn/cnd.html) |
+| 大纪元时报     | [https://s3.us-west-1.amazonaws.com/tc-vn/cet.html](https://s3.us-west-1.amazonaws.com/tc-vn/cet.html) |
+| 希望之声     | [https://s3.us-west-1.amazonaws.com/tc-vn/chp.html](https://s3.us-west-1.amazonaws.com/tc-vn/chp.html) |
+| 阿波罗新闻网    | [https://s3.us-west-1.amazonaws.com/tc-vn/cab.html](https://s3.us-west-1.amazonaws.com/tc-vn/cab.html) |
+| 天潮信使     | [https://s3.us-west-1.amazonaws.com/tc-vn/ctcxs.html](https://s3.us-west-1.amazonaws.com/tc-vn/ctcxs.html) |
 | YouTube/网站导航 | [https://fan2.164292.xyz/Alvin9999/](https://fan2.164292.xyz/Alvin9999/)               |
 
 ***

@@ -1,4 +1,4 @@
-**北京时间2025年6月8日更新。**
+**北京时间2025年6月10日更新。**
 
 ***
 
@@ -106,7 +106,7 @@
 | 希望之声     | [https://s3.us-west-1.amazonaws.com/tc-vn/chp.html](https://s3.us-west-1.amazonaws.com/tc-vn/chp.html) |
 | 阿波罗新闻网    | [https://s3.us-west-1.amazonaws.com/tc-vn/cab.html](https://s3.us-west-1.amazonaws.com/tc-vn/cab.html) |
 | 天潮信使     | [https://s3.us-west-1.amazonaws.com/tc-vn/ctcxs.html](https://s3.us-west-1.amazonaws.com/tc-vn/ctcxs.html) |
-| YouTube/网站导航 | [https://fan2.164292.xyz/Alvin9999/](https://fan2.164292.xyz/Alvin9999/)               |
+| YouTube/网站导航 | [https://fan3.164292.xyz/Alvin9999/](https://fan3.164292.xyz/Alvin9999/)               |
 
 ***
 

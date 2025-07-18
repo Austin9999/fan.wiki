@@ -1,4 +1,4 @@
-**2025年7月17日更新海外直翻站点。**
+**2025年7月18日更新海外直翻站点。**
 
 ***
 
@@ -90,19 +90,19 @@
 
 | 网站                  | 地址1                                |
 |---------------------|-------------------------------------|
-| 动态网               | [https://fan.836547.xyz/20](https://fan.836547.xyz/20)   |
-| 干净世界             | [https://fan.836547.xyz/1](https://fan.836547.xyz/1)     |
-| 禁闻网               | [https://fan.836547.xyz/3](https://fan.836547.xyz/3)     |
-| 大纪元新闻网         | [https://fan.836547.xyz/90](https://fan.836547.xyz/90)   |
-| 新唐人电视台         | [https://fan.836547.xyz/4](https://fan.836547.xyz/4)     |
-| 新唐人直播           | [https://fan.836547.xyz/28](https://fan.836547.xyz/28)   |
-| 希望之声             | [https://fan.836547.xyz/6](https://fan.836547.xyz/6)     |
-| 自由亚洲电台         | [https://fan.836547.xyz/65](https://fan.836547.xyz/65)   |
-| 美国之音             | [https://fan.836547.xyz/66](https://fan.836547.xyz/66)   |
-| 阿波罗新闻网         | [https://fan.836547.xyz/7](https://fan.836547.xyz/7)     |
-| 自媒体频道汇总1     | [https://fan.836547.xyz/88](https://fan.836547.xyz/88)   |
-| 自媒体频道汇总2     | [https://fan.836547.xyz/89](https://fan.836547.xyz/89)   |
-| 三退保平安（化名也可以）  | [https://fan.836547.xyz/13](https://fan.836547.xyz/13)   |
+| 动态网               | [https://fan.534303.xyz/20](https://fan.534303.xyz/20)   |
+| 干净世界             | [https://fan.534303.xyz/1](https://fan.534303.xyz/1)     |
+| 禁闻网               | [https://fan.534303.xyz/3](https://fan.534303.xyz/3)     |
+| 大纪元新闻网         | [https://fan.534303.xyz/90](https://fan.534303.xyz/90)   |
+| 新唐人电视台         | [https://fan.534303.xyz/4](https://fan.534303.xyz/4)     |
+| 新唐人直播           | [https://fan.534303.xyz/28](https://fan.534303.xyz/28)   |
+| 希望之声             | [https://fan.534303.xyz/6](https://fan.534303.xyz/6)     |
+| 自由亚洲电台         | [https://fan.534303.xyz/65](https://fan.534303.xyz/65)   |
+| 美国之音             | [https://fan.534303.xyz/66](https://fan.534303.xyz/66)   |
+| 阿波罗新闻网         | [https://fan.534303.xyz/7](https://fan.534303.xyz/7)     |
+| 自媒体频道汇总1     | [https://fan.534303.xyz/88](https://fan.534303.xyz/88)   |
+| 自媒体频道汇总2     | [https://fan.534303.xyz/89](https://fan.534303.xyz/89)   |
+| 三退保平安（化名也可以）  | [https://fan.534303.xyz/13](https://fan.534303.xyz/13)   |
 |[三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) |   |
 
 

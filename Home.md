@@ -1,4 +1,4 @@
-**2025年7月21日更新海外直翻站点。**
+**2025年7月22日更新。**
 
 ***
 
@@ -115,7 +115,7 @@
 | 希望之声     | [https://s3.us-west-1.amazonaws.com/tc-vn/chp.html](https://s3.us-west-1.amazonaws.com/tc-vn/chp.html) |
 | 阿波罗新闻网    | [https://s3.us-west-1.amazonaws.com/tc-vn/cab.html](https://s3.us-west-1.amazonaws.com/tc-vn/cab.html) |
 | 天潮信使     | [https://s3.us-west-1.amazonaws.com/tc-vn/ctcxs.html](https://s3.us-west-1.amazonaws.com/tc-vn/ctcxs.html) |
-| YouTube/网站导航 | [https://fan3.164292.xyz/Alvin9999/](https://fan3.164292.xyz/Alvin9999/)               |
+| YouTube/网站导航 | [https://fan4.164292.xyz/Alvin9999/](https://fan4.164292.xyz/Alvin9999/)               |
 
 ***
 

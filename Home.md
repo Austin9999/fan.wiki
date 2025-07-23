@@ -1,4 +1,4 @@
-**2025年7月22日更新。**
+**2025年7月23日更新直翻海外站点。**
 
 ***
 
@@ -92,7 +92,8 @@
 |---------------------|-------------------------------------|
 | 动态网1               | [https://fan.534303.xyz/20](https://fan.534303.xyz/20)   |
 | 动态网2               | [https://d12x1vmfknsipr.cloudfront.net/20](https://d12x1vmfknsipr.cloudfront.net/20)   |
-| 干净世界             | [https://fan.534303.xyz/1](https://fan.534303.xyz/1)     |
+| 干净世界1             | [https://fan.534303.xyz/1](https://fan.534303.xyz/1)     |
+| 干净世界2             | [https://d12x1vmfknsipr.cloudfront.net/1](https://d12x1vmfknsipr.cloudfront.net/1)     |
 | 禁闻网               | [https://fan.534303.xyz/3](https://fan.534303.xyz/3)     |
 | 大纪元新闻网         | [https://fan.534303.xyz/90](https://fan.534303.xyz/90)   |
 | 新唐人电视台         | [https://fan.534303.xyz/4](https://fan.534303.xyz/4)     |

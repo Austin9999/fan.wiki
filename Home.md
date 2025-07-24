@@ -96,17 +96,16 @@
 | 动态网2               | [https://d1x40cu5rkujsy.cloudfront.net/20](https://d1x40cu5rkujsy.cloudfront.net/20)   |
 | 干净世界1             | [https://fan.534303.xyz/1](https://fan.534303.xyz/1)     |
 | 干净世界2             | [https://d1x40cu5rkujsy.cloudfront.net/1](https://d1x40cu5rkujsy.cloudfront.net/1)     |
-| 禁闻网               | [https://fan.534303.xyz/3](https://fan.534303.xyz/3)     |
-| 大纪元新闻网         | [https://fan.534303.xyz/90](https://fan.534303.xyz/90)   |
-| 新唐人电视台         | [https://fan.534303.xyz/4](https://fan.534303.xyz/4)     |
-| 新唐人直播           | [https://fan.534303.xyz/28](https://fan.534303.xyz/28)   |
-| 希望之声             | [https://fan.534303.xyz/6](https://fan.534303.xyz/6)     |
-| 自由亚洲电台         | [https://fan.534303.xyz/65](https://fan.534303.xyz/65)   |
-| 美国之音             | [https://fan.534303.xyz/66](https://fan.534303.xyz/66)   |
-| 阿波罗新闻网         | [https://fan.534303.xyz/7](https://fan.534303.xyz/7)     |
-| 自媒体频道汇总1     | [https://fan.534303.xyz/88](https://fan.534303.xyz/88)   |
-| 自媒体频道汇总2     | [https://fan.534303.xyz/89](https://fan.534303.xyz/89)   |
-| 三退保平安（化名也可以）  | [https://fan.534303.xyz/13](https://fan.534303.xyz/13)   |
+| 禁闻网               | [https://d1x40cu5rkujsy.cloudfront.net/3](https://d1x40cu5rkujsy.cloudfront.net/3)     |
+| 阿波罗新闻网         | [https://d1x40cu5rkujsy.cloudfront.net/7](https://d1x40cu5rkujsy.cloudfront.net/7)     |
+| 大纪元新闻网         | [https://d1x40cu5rkujsy.cloudfront.net/90](https://d1x40cu5rkujsy.cloudfront.net/90)   |
+| 看中国新闻网         | [https://d1x40cu5rkujsy.cloudfront.net/5](https://d1x40cu5rkujsy.cloudfront.net/5)     |
+| 新唐人电视台         | [https://d1x40cu5rkujsy.cloudfront.net/4](https://d1x40cu5rkujsy.cloudfront.net/4)     |
+| 新唐人直播           | [https://d1x40cu5rkujsy.cloudfront.net/28](https://d1x40cu5rkujsy.cloudfront.net/28)   |
+| 自媒体频道汇总1      | [https://d1x40cu5rkujsy.cloudfront.net/88](https://d1x40cu5rkujsy.cloudfront.net/88)   |
+| 自媒体频道汇总2      | [https://d1x40cu5rkujsy.cloudfront.net/89](https://d1x40cu5rkujsy.cloudfront.net/89)   |
+| 无界浏览             | [https://d1x40cu5rkujsy.cloudfront.net/57](https://d1x40cu5rkujsy.cloudfront.net/57)   |
+| 三退保平安（化名也可以）  | [https://d1x40cu5rkujsy.cloudfront.net/13](https://d1x40cu5rkujsy.cloudfront.net/13)   |
 |[三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) |   |
 
 

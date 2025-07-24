@@ -94,8 +94,10 @@
 |---------------------|-------------------------------------|
 | 动态网1               | [https://fan.534303.xyz/20](https://fan.534303.xyz/20)   |
 | 动态网2               | [https://d1x40cu5rkujsy.cloudfront.net/20](https://d1x40cu5rkujsy.cloudfront.net/20)   |
+| 动态网3               | [https://fan.588090.xyz/20](https://fan.588090.xyz/20)   |
 | 干净世界1             | [https://fan.534303.xyz/1](https://fan.534303.xyz/1)     |
 | 干净世界2             | [https://d1x40cu5rkujsy.cloudfront.net/1](https://d1x40cu5rkujsy.cloudfront.net/1)     |
+| 干净世界3             | [https://fan.588090.xyz/1](https://fan.588090.xyz/1)     |
 | 禁闻网               | [https://d1x40cu5rkujsy.cloudfront.net/3](https://d1x40cu5rkujsy.cloudfront.net/3)     |
 | 阿波罗新闻网         | [https://d1x40cu5rkujsy.cloudfront.net/7](https://d1x40cu5rkujsy.cloudfront.net/7)     |
 | 大纪元新闻网         | [https://d1x40cu5rkujsy.cloudfront.net/90](https://d1x40cu5rkujsy.cloudfront.net/90)   |

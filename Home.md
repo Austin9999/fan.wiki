@@ -90,22 +90,22 @@
 
 | 网站                  | 地址1                                |
 |---------------------|-------------------------------------|
-| 动态网1               | [https://d1nrfisq72j4dn.cloudfront.net/20](https://d1nrfisq72j4dn.cloudfront.net/20)   |
-| 动态网2               | [https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html](https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html)   |
-| 动态网3               | [https://fan.588090.xyz/20](https://fan.588090.xyz/20)   |
-| 干净世界1             | [https://d1nrfisq72j4dn.cloudfront.net/1](https://d1nrfisq72j4dn.cloudfront.net/1)     |
-| 干净世界2             | [https://fan.534303.xyz/1](https://fan.534303.xyz/1)     |
-| 干净世界3             | [https://fan.588090.xyz/1](https://fan.588090.xyz/1)     |
-| 禁闻网               | [https://d1nrfisq72j4dn.cloudfront.net/3](https://d1nrfisq72j4dn.cloudfront.net/3)     |
-| 阿波罗新闻网         | [https://d1nrfisq72j4dn.cloudfront.net/7](https://d1nrfisq72j4dn.cloudfront.net/7)     |
-| 大纪元新闻网         | [https://d1nrfisq72j4dn.cloudfront.net/90](https://d1nrfisq72j4dn.cloudfront.net/90)   |
-| 看中国新闻网         | [https://d1nrfisq72j4dn.cloudfront.net/5](https://d1nrfisq72j4dn.cloudfront.net/5)     |
-| 新唐人电视台         | [https://d1nrfisq72j4dn.cloudfront.net/4](https://d1nrfisq72j4dn.cloudfront.net/4)     |
-| 新唐人直播           | [https://d1nrfisq72j4dn.cloudfront.net/28](https://d1nrfisq72j4dn.cloudfront.net/28)   |
-| 自媒体频道汇总1      | [https://d1nrfisq72j4dn.cloudfront.net/88](https://d1nrfisq72j4dn.cloudfront.net/88)   |
-| 自媒体频道汇总2      | [https://d1nrfisq72j4dn.cloudfront.net/89](https://d1nrfisq72j4dn.cloudfront.net/89)   |
-| 无界浏览             | [https://d1nrfisq72j4dn.cloudfront.net/57](https://d1nrfisq72j4dn.cloudfront.net/57)   |
-| 三退保平安（化名也可以）  | [https://d1nrfisq72j4dn.cloudfront.net/13](https://d1nrfisq72j4dn.cloudfront.net/13)   |
+| 动态网1               | [https://fan.588090.xyz/20](https://fan.588090.xyz/20)   |
+| 动态网2               | [https://d1nrfisq72j4dn.cloudfront.net/20](https://d1nrfisq72j4dn.cloudfront.net/20)   |
+| 动态网3               | [https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html](https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html)   |
+| 干净世界1             | [https://fan.588090.xyz/1](https://fan.588090.xyz/1)     |
+| 干净世界2             | [https://fan.534303.xyz/1](https://fan.588090.xyz/1)     |
+| 干净世界3             | [https://d1nrfisq72j4dn.cloudfront.net/1](https://d1nrfisq72j4dn.cloudfront.net/1)     |
+| 禁闻网               | [https://fan.588090.xyz/3](https://fan.588090.xyz/3)     |
+| 阿波罗新闻网         | [https://fan.588090.xyz/7](https://fan.588090.xyz/7)     |
+| 大纪元新闻网         | [https://fan.588090.xyz/90](https://fan.588090.xyz/90)   |
+| 看中国新闻网         | [https://fan.588090.xyz/5](https://fan.588090.xyz/5)     |
+| 新唐人电视台         | [https://fan.588090.xyz/4](https://fan.588090.xyz/4)     |
+| 新唐人直播           | [https://fan.588090.xyz/28](https://fan.588090.xyz/28)   |
+| 自媒体频道汇总1      | [https://fan.588090.xyz/88](https://fan.588090.xyz/88)   |
+| 自媒体频道汇总2      | [https://fan.588090.xyz/89](https://fan.588090.xyz/89)   |
+| 无界浏览             | [https://fan.588090.xyz/57](https://fan.588090.xyz/57)   |
+| 三退保平安（化名也可以） | [https://fan.588090.xyz/13](https://fan.588090.xyz/13)   |
 |[三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) |   |
 
 

@@ -88,12 +88,10 @@
 
 **🌐 直翻海外站点**
 
-⚠️注意：下面这个表格的直翻网址目前共有3种，都是【域名+/数字】的形式来访问海外网站。可以参考动态网和干净世界的访问方式。
-
 | 网站                  | 地址1                                |
 |---------------------|-------------------------------------|
 | 动态网1               | [https://d1nrfisq72j4dn.cloudfront.net/20](https://d1nrfisq72j4dn.cloudfront.net/20)   |
-| 动态网2               | [https://fan.534303.xyz/20](https://fan.534303.xyz/20)   |
+| 动态网2               | [https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html](https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html)   |
 | 动态网3               | [https://fan.588090.xyz/20](https://fan.588090.xyz/20)   |
 | 干净世界1             | [https://d1nrfisq72j4dn.cloudfront.net/1](https://d1nrfisq72j4dn.cloudfront.net/1)     |
 | 干净世界2             | [https://fan.534303.xyz/1](https://fan.534303.xyz/1)     |

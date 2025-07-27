@@ -1,4 +1,4 @@
-**2025年7月27日更新直翻海外站点。**
+**2025年7月28日更新直翻海外站点。**
 
 ***
 
@@ -94,7 +94,7 @@
 | 动态网2               | [https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html](https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html)   |
 | 干净世界1             | [https://fan.588090.xyz/1](https://fan.588090.xyz/1)     |
 | 干净世界2             | [https://s3.us-west-2.amazonaws.com/zhifan2/gj.html](https://s3.us-west-2.amazonaws.com/zhifan2/gj.html)     |
-| 干净世界3             | [https://d1nrfisq72j4dn.cloudfront.net/1](https://d1nrfisq72j4dn.cloudfront.net/1)     |
+| 干净世界3             | [https://d3paebti4e8qvg.cloudfront.net/1](https://d3paebti4e8qvg.cloudfront.net/1)     |
 | 禁闻网               | [https://fan.588090.xyz/3](https://fan.588090.xyz/3)     |
 | 阿波罗新闻网         | [https://fan.588090.xyz/7](https://fan.588090.xyz/7)     |
 | 大纪元新闻网         | [https://fan.588090.xyz/90](https://fan.588090.xyz/90)   |

@@ -1,4 +1,4 @@
-**2025年7月26日更新直翻海外站点。**
+**2025年7月27日更新直翻海外站点。**
 
 ***
 
@@ -91,8 +91,7 @@
 | 网站                  | 地址1                                |
 |---------------------|-------------------------------------|
 | 动态网1               | [https://fan.588090.xyz/20](https://fan.588090.xyz/20)   |
-| 动态网2               | [https://d1nrfisq72j4dn.cloudfront.net/20](https://d1nrfisq72j4dn.cloudfront.net/20)   |
-| 动态网3               | [https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html](https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html)   |
+| 动态网2               | [https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html](https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html)   |
 | 干净世界1             | [https://fan.588090.xyz/1](https://fan.588090.xyz/1)     |
 | 干净世界2             | [https://fan.534303.xyz/1](https://fan.588090.xyz/1)     |
 | 干净世界3             | [https://d1nrfisq72j4dn.cloudfront.net/1](https://d1nrfisq72j4dn.cloudfront.net/1)     |

@@ -94,7 +94,7 @@
 | 动态网2               | [https://fan4.534303.xyz/20](https://fan4.534303.xyz/20)   |
 | 干净世界1             | [https://s3.us-west-2.amazonaws.com/zhifan2/gj.html](https://s3.us-west-2.amazonaws.com/zhifan2/gj.html)     |
 | 干净世界2             | [https://fan4.534303.xyz/1](https://fan4.534303.xyz/1)     |
-| 干净世界3             | [https://d3paebti4e8qvg.cloudfront.net/1](https://d3paebti4e8qvg.cloudfront.net/1)     |
+| 干净世界3             | [https://d1o9b0e0mxbu92.cloudfront.net/1](https://d1o9b0e0mxbu92.cloudfront.net/1)     |
 | 禁闻网               | [https://fan4.534303.xyz/3](https://fan4.534303.xyz/3)     |
 | 阿波罗新闻网         | [https://fan4.534303.xyz/7](https://fan4.534303.xyz/7)     |
 | 大纪元新闻网         | [https://fan4.534303.xyz/90](https://fan4.534303.xyz/90)   |

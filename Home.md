@@ -1,4 +1,4 @@
-**2025年7月28日更新直翻海外站点。**
+**2025年7月29日更新直翻海外站点。**
 
 ***
 
@@ -91,20 +91,20 @@
 | 网站                  | 地址1                                |
 |---------------------|-------------------------------------|
 | 动态网1               | [https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html](https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html)   |
-| 动态网2               | [https://fan.588090.xyz/20](https://fan.588090.xyz/20)   |
+| 动态网2               | [https://fan4.534303.xyz/20](https://fan4.534303.xyz/20)   |
 | 干净世界1             | [https://s3.us-west-2.amazonaws.com/zhifan2/gj.html](https://s3.us-west-2.amazonaws.com/zhifan2/gj.html)     |
-| 干净世界2             | [https://fan.588090.xyz/1](https://fan.588090.xyz/1)     |
+| 干净世界2             | [https://fan4.534303.xyz/1](https://fan4.534303.xyz/1)     |
 | 干净世界3             | [https://d3paebti4e8qvg.cloudfront.net/1](https://d3paebti4e8qvg.cloudfront.net/1)     |
-| 禁闻网               | [https://fan.588090.xyz/3](https://fan.588090.xyz/3)     |
-| 阿波罗新闻网         | [https://fan.588090.xyz/7](https://fan.588090.xyz/7)     |
-| 大纪元新闻网         | [https://fan.588090.xyz/90](https://fan.588090.xyz/90)   |
-| 看中国新闻网         | [https://fan.588090.xyz/5](https://fan.588090.xyz/5)     |
-| 新唐人电视台         | [https://fan.588090.xyz/4](https://fan.588090.xyz/4)     |
-| 新唐人直播           | [https://fan.588090.xyz/28](https://fan.588090.xyz/28)   |
-| 自媒体频道汇总1      | [https://fan.588090.xyz/88](https://fan.588090.xyz/88)   |
-| 自媒体频道汇总2      | [https://fan.588090.xyz/89](https://fan.588090.xyz/89)   |
-| 无界浏览             | [https://fan.588090.xyz/57](https://fan.588090.xyz/57)   |
-| 三退保平安（化名也可以） | [https://fan.588090.xyz/13](https://fan.588090.xyz/13)   |
+| 禁闻网               | [https://fan4.534303.xyz/3](https://fan4.534303.xyz/3)     |
+| 阿波罗新闻网         | [https://fan4.534303.xyz/7](https://fan4.534303.xyz/7)     |
+| 大纪元新闻网         | [https://fan4.534303.xyz/90](https://fan4.534303.xyz/90)   |
+| 看中国新闻网         | [https://fan4.534303.xyz/5](https://fan4.534303.xyz/5)     |
+| 新唐人电视台         | [https://fan4.534303.xyz/4](https://fan4.534303.xyz/4)     |
+| 新唐人直播           | [https://fan4.534303.xyz/28](https://fan4.534303.xyz/28)   |
+| 自媒体频道汇总1      | [https://fan4.534303.xyz/88](https://fan4.534303.xyz/88)   |
+| 自媒体频道汇总2      | [https://fan4.534303.xyz/89](https://fan4.534303.xyz89)   |
+| 无界浏览             | [https://fan4.534303.xyz/57](https://fan4.534303.xyz/57)   |
+| 三退保平安（化名也可以） | [https://fan4.534303.xyz/13](https://fan4.534303.xyz/13)   |
 |[三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) |   |
 
 

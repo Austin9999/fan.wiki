@@ -90,10 +90,10 @@
 
 | 网站                  | 地址1                                |
 |---------------------|-------------------------------------|
-| 动态网1               | [https://fan.588090.xyz/20](https://fan.588090.xyz/20)   |
-| 动态网2               | [https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html](https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html)   |
-| 干净世界1             | [https://fan.588090.xyz/1](https://fan.588090.xyz/1)     |
-| 干净世界2             | [https://s3.us-west-2.amazonaws.com/zhifan2/gj.html](https://s3.us-west-2.amazonaws.com/zhifan2/gj.html)     |
+| 动态网1               | [https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html](https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html)   |
+| 动态网2               | [https://fan.588090.xyz/20](https://fan.588090.xyz/20)   |
+| 干净世界1             | [https://s3.us-west-2.amazonaws.com/zhifan2/gj.html](https://s3.us-west-2.amazonaws.com/zhifan2/gj.html)     |
+| 干净世界2             | [https://fan.588090.xyz/1](https://fan.588090.xyz/1)     |
 | 干净世界3             | [https://d3paebti4e8qvg.cloudfront.net/1](https://d3paebti4e8qvg.cloudfront.net/1)     |
 | 禁闻网               | [https://fan.588090.xyz/3](https://fan.588090.xyz/3)     |
 | 阿波罗新闻网         | [https://fan.588090.xyz/7](https://fan.588090.xyz/7)     |

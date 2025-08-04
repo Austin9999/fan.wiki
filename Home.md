@@ -1,4 +1,4 @@
-**2025年8月2日更新直翻海外站点。**
+**2025年8月4日更新直翻海外站点。**
 
 ***
 
@@ -91,19 +91,19 @@
 | 网站                  | 地址1                                |
 |---------------------|-------------------------------------|
 | 动态网1               | [https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html](https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html)   |
-| 动态网2               | [https://dfxlkxc6segjc.cloudfront.net/20](https://dfxlkxc6segjc.cloudfront.net/20)   |
+| 动态网2               | [https://dokhv149x27kv.cloudfront.net/20](https://dokhv149x27kv.cloudfront.net/20)   |
 | 干净世界1             | [https://s3.us-west-2.amazonaws.com/zhifan2/gj.html](https://s3.us-west-2.amazonaws.com/zhifan2/gj.html)     |
-| 干净世界2             | [https://dfxlkxc6segjc.cloudfront.net/1](https://dfxlkxc6segjc.cloudfront.net/1)     |
-| 禁闻网               | [https://dfxlkxc6segjc.cloudfront.net/3](https://dfxlkxc6segjc.cloudfront.net/3)     |
-| 阿波罗新闻网         | [https://dfxlkxc6segjc.cloudfront.net/7](https://dfxlkxc6segjc.cloudfront.net/7)     |
-| 大纪元新闻网         | [https://dfxlkxc6segjc.cloudfront.net/90](https://dfxlkxc6segjc.cloudfront.net/90)   |
-| 看中国新闻网         | [https://dfxlkxc6segjc.cloudfront.net/5](https://dfxlkxc6segjc.cloudfront.net/5)     |
-| 新唐人电视台         | [https://dfxlkxc6segjc.cloudfront.net/4](https://dfxlkxc6segjc.cloudfront.net/4)     |
-| 新唐人直播           | [https://dfxlkxc6segjc.cloudfront.net/28](https://dfxlkxc6segjc.cloudfront.net/28)   |
-| 自媒体频道汇总1      | [https://dfxlkxc6segjc.cloudfront.net/88](https://dfxlkxc6segjc.cloudfront.net/88)   |
-| 自媒体频道汇总2      | [https://dfxlkxc6segjc.cloudfront.net/89](https://dfxlkxc6segjc.cloudfront.net/89)   |
-| 无界浏览             | [https://dfxlkxc6segjc.cloudfront.net/57](https://dfxlkxc6segjc.cloudfront.net/57)   |
-| 三退保平安（化名也可以） | [https://dfxlkxc6segjc.cloudfront.net/13](https://dfxlkxc6segjc.cloudfront.net/13)   |
+| 干净世界2             | [https://dokhv149x27kv.cloudfront.net/1](https://dokhv149x27kv.cloudfront.net/1)     |
+| 禁闻网               | [https://dokhv149x27kv.cloudfront.net/3](https://dokhv149x27kv.cloudfront.net/3)     |
+| 阿波罗新闻网         | [https://dokhv149x27kv.cloudfront.net/7](https://dokhv149x27kv.cloudfront.net/7)     |
+| 大纪元新闻网         | [https://dokhv149x27kv.cloudfront.net/90](https://dokhv149x27kv.cloudfront.net/90)   |
+| 看中国新闻网         | [https://dokhv149x27kv.cloudfront.net/5](https://dokhv149x27kv.cloudfront.net/5)     |
+| 新唐人电视台         | [https://dokhv149x27kv.cloudfront.net/4](https://dokhv149x27kv.cloudfront.net/4)     |
+| 新唐人直播           | [https://dokhv149x27kv.cloudfront.net/28](https://dokhv149x27kv.cloudfront.net/28)   |
+| 自媒体频道汇总1      | [https://dokhv149x27kv.cloudfront.net/88](https://dokhv149x27kv.cloudfront.net/88)   |
+| 自媒体频道汇总2      | [https://dokhv149x27kv.cloudfront.net/89](https://dokhv149x27kv.cloudfront.net/89)   |
+| 无界浏览             | [https://dokhv149x27kv.cloudfront.net/57](https://dokhv149x27kv.cloudfront.net/57)   |
+| 三退保平安（化名也可以） | [https://dokhv149x27kv.cloudfront.net/13](https://dokhv149x27kv.cloudfront.net/13)   |
 |[三退常见问题解答](https://github.com/Austin9999/fan/wiki/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) |   |
 
 

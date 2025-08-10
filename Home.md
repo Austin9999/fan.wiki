@@ -92,12 +92,10 @@
 
 | 网站                  | 地址1                                |
 |---------------------|-------------------------------------|
-| 动态网1               | [https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html](https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html)   |
-| 动态网2               | [https://d1h4ihsenf70wu.cloudfront.net/20](https://d1h4ihsenf70wu.cloudfront.net/20)   |
-| 干净世界1             | [https://s3.us-west-2.amazonaws.com/zhifan2/gj.html](https://s3.us-west-2.amazonaws.com/zhifan2/gj.html)     |
-| 干净世界2             | [https://d1h4ihsenf70wu.cloudfront.net/1](https://d1h4ihsenf70wu.cloudfront.net/1)     |
+| 动态网               | [https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html](https://s3.us-west-2.amazonaws.com/zhifan2/dtw.html)   |
+| 干净世界             | [https://s3.us-west-2.amazonaws.com/zhifan2/gj.html](https://s3.us-west-2.amazonaws.com/zhifan2/gj.html)     |
+| 阿波罗新闻网     | [https://s3.us-west-2.amazonaws.com/zhifan2/abo.html](https://s3.us-west-2.amazonaws.com/zhifan2/abo.html)   |
 | 禁闻网               | [https://d1h4ihsenf70wu.cloudfront.net/3](https://d1h4ihsenf70wu.cloudfront.net/3)     |
-| 阿波罗新闻网         | [https://d1h4ihsenf70wu.cloudfront.net/7](https://d1h4ihsenf70wu.cloudfront.net/7)     |
 | 大纪元新闻网         | [https://d1h4ihsenf70wu.cloudfront.net/90](https://d1h4ihsenf70wu.cloudfront.net/90)   |
 | 看中国新闻网         | [https://d1h4ihsenf70wu.cloudfront.net/5](https://d1h4ihsenf70wu.cloudfront.net/5)     |
 | 新唐人电视台         | [https://d1h4ihsenf70wu.cloudfront.net/4](https://d1h4ihsenf70wu.cloudfront.net/4)     |
@@ -112,11 +110,6 @@
 | 平台         | 链接                                                                                   |
 |--------------|----------------------------------------------------------------------------------------|
 | 中国禁片  | [https://s3.us-east-1.amazonaws.com/tcxs/jp-zysw.html](https://s3.us-east-1.amazonaws.com/tcxs/jp-zysw.html) |
-| 新唐人电视台   | [https://s3.us-west-1.amazonaws.com/tc-vn/cnd.html](https://s3.us-west-1.amazonaws.com/tc-vn/cnd.html) |
-| 大纪元时报     | [https://s3.us-west-1.amazonaws.com/tc-vn/cet.html](https://s3.us-west-1.amazonaws.com/tc-vn/cet.html) |
-| 希望之声     | [https://s3.us-west-1.amazonaws.com/tc-vn/chp.html](https://s3.us-west-1.amazonaws.com/tc-vn/chp.html) |
-| 阿波罗新闻网    | [https://s3.us-west-1.amazonaws.com/tc-vn/cab.html](https://s3.us-west-1.amazonaws.com/tc-vn/cab.html) |
-| 天潮信使     | [https://s3.us-west-1.amazonaws.com/tc-vn/ctcxs.html](https://s3.us-west-1.amazonaws.com/tc-vn/ctcxs.html) |
 | YouTube/网站导航 | [https://s3.us-west-2.amazonaws.com/zhifan2/ytb.html](https://s3.us-west-2.amazonaws.com/zhifan2/ytb.html)               |
 
 ***

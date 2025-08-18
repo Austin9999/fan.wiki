@@ -1,4 +1,4 @@
-**2025年8月17日更新。**
+**2025年8月18日更新。**
 
 ***
 
@@ -36,21 +36,21 @@
 
 **📺 视频推荐**：
 
-- [纪录片《江油事件》](https://fan.760036.xyz/jiangyou/)
+- [纪录片《江油事件》](https://fan.617346.xyz/jiangyou/)
 
-- [1989六四事件:广场备忘录-BBC News 中文](https://fan.760036.xyz/gc/)
+- [1989六四事件:广场备忘录-BBC News 中文](https://fan.617346.xyz/gc/)
 
-- [天安门自焚事件真相《伪火》](https://fan.760036.xyz/wh/)
+- [天安门自焚事件真相《伪火》](https://fan.617346.xyz/wh/)
 
-- [关于台湾的5大真相](https://fan.760036.xyz/tw/)
+- [关于台湾的5大真相](https://fan.617346.xyz/tw/)
 
-- [历史真相系列纪录片《九评》](https://fan.760036.xyz/9ping/)
+- [历史真相系列纪录片《九评》](https://fan.617346.xyz/9ping/)
 
-- [章天亮博士谈另类避疫方法](https://fan.760036.xyz/avoid/)
+- [章天亮博士谈另类避疫方法](https://fan.617346.xyz/avoid/)
 
-- [“三阿哥”的戏剧人生](https://fan.760036.xyz/jgy/)
+- [“三阿哥”的戏剧人生](https://fan.617346.xyz/jgy/)
 
-- [北宋预言《梅花诗》](https://fan.760036.xyz/meihua/)
+- [北宋预言《梅花诗》](https://fan.617346.xyz/meihua/)
 
 ***
 

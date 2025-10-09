@@ -1,4 +1,4 @@
-**2025年10月9日更新。**
+**2025年10月10日更新。**
 
 ***
 
@@ -36,21 +36,21 @@
 
 **📺 视频推荐**：
 
-- [纪录片《江油事件》](https://dz45tjqpw4r99.cloudfront.net/jiangyou/)
+- [纪录片《江油事件》](https://dk725ilni7h0f.cloudfront.net/jiangyou/)
 
-- [1989六四事件:广场备忘录-BBC News 中文](https://dz45tjqpw4r99.cloudfront.net/gc/)
+- [1989六四事件:广场备忘录-BBC News 中文](https://dk725ilni7h0f.cloudfront.net/gc/)
 
-- [天安门自焚事件真相《伪火》](https://dz45tjqpw4r99.cloudfront.net/wh/)
+- [天安门自焚事件真相《伪火》](https://dk725ilni7h0f.cloudfront.net/wh/)
 
-- [关于台湾的5大真相](https://dz45tjqpw4r99.cloudfront.net/tw/)
+- [关于台湾的5大真相](https://dk725ilni7h0f.cloudfront.net/tw/)
 
-- [历史真相系列纪录片《九评》](https://dz45tjqpw4r99.cloudfront.net/9ping/)
+- [历史真相系列纪录片《九评》](https://dk725ilni7h0f.cloudfront.net/9ping/)
 
-- [章天亮博士谈另类避疫方法](https://dz45tjqpw4r99.cloudfront.net/avoid/)
+- [章天亮博士谈另类避疫方法](https://dk725ilni7h0f.cloudfront.net/avoid/)
 
-- [“三阿哥”的戏剧人生](https://dz45tjqpw4r99.cloudfront.net/jgy/)
+- [“三阿哥”的戏剧人生](https://dk725ilni7h0f.cloudfront.net/jgy/)
 
-- [北宋预言《梅花诗》](https://dz45tjqpw4r99.cloudfront.net/meihua/)
+- [北宋预言《梅花诗》](https://dk725ilni7h0f.cloudfront.net/meihua/)
 
 ***
 

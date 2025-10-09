@@ -34,23 +34,23 @@
 
 ***
 
-**📺 视频推荐**：
+**📺 真相视频推荐**
 
-- [纪录片《江油事件》](https://dk725ilni7h0f.cloudfront.net/jiangyou/)
+- [纪录片《江油事件》](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
 
-- [1989六四事件:广场备忘录-BBC News 中文](https://dk725ilni7h0f.cloudfront.net/gc/)
+- [1989六四事件:广场备忘录-BBC News 中文](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
 
-- [天安门自焚事件真相《伪火》](https://dk725ilni7h0f.cloudfront.net/wh/)
+- [天安门自焚事件真相《伪火》](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
 
-- [关于台湾的5大真相](https://dk725ilni7h0f.cloudfront.net/tw/)
+- [关于台湾的5大真相](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
 
-- [历史真相系列纪录片《九评》](https://dk725ilni7h0f.cloudfront.net/9ping/)
+- [历史真相系列纪录片《九评》](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
 
-- [章天亮博士谈另类避疫方法](https://dk725ilni7h0f.cloudfront.net/avoid/)
+- [章天亮博士谈另类避疫方法](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
 
-- [“三阿哥”的戏剧人生](https://dk725ilni7h0f.cloudfront.net/jgy/)
+- [“三阿哥”的戏剧人生](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
 
-- [北宋预言《梅花诗》](https://dk725ilni7h0f.cloudfront.net/meihua/)
+- [北宋预言《梅花诗》](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
 
 ***
 

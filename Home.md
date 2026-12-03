@@ -1,4 +1,4 @@
-**2026年11月25日更新Supermium版本和zolo安卓版2.2。**
+**2026年12月4日更新。**
 
 ***
 
@@ -88,13 +88,8 @@
 
 | 网站              | 地址                                |
 |-------------------|--------------------------------------|
-| 动态网           | [https://s3.dualstack.us-east-1.amazonaws.com/zhifan/dtw.html](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/dtw.html)  |
-|[三退常见问题解答](https://gitlab.com/xiaopangzi13140/free/-/wikis/%E4%B8%89%E9%80%80%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) |   |
-
-
-| 平台         | 链接                                                                                   |
-|--------------|----------------------------------------------------------------------------------------|
-| YouTube/网站导航 | [https://s3.dualstack.us-east-1.amazonaws.com/zhifan/ytb.html](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/ytb.html)      |
+| 动态网           | [https://s3.us-east-1.amazonaws.com/zhifan/dtw.html](https://s3.us-east-1.amazonaws.com/zhifan/dtw.html)  |
+| YouTube/网站导航 | [https://s3.us-east-1.amazonaws.com/zhifan/ytb.html](https://s3.us-east-1.amazonaws.com/zhifan/ytb.html)      |
 
 
 ***

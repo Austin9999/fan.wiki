@@ -27,25 +27,25 @@
 
 **📺 真相视频推荐**
 
-- [纪录片《江油事件》](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
+- [纪录片《江油事件》](https://s3.us-east-1.amazonaws.com/zhifan/zx.html)
 
-- [1989六四事件:广场备忘录-BBC News 中文](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
+- [1989六四事件:广场备忘录-BBC News 中文](https://s3.us-east-1.amazonaws.com/zhifan/zx.html)
 
-- [天安门自焚事件真相《伪火》](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
+- [天安门自焚事件真相《伪火》](https://s3.us-east-1.amazonaws.com/zhifan/zx.html)
 
-- [关于台湾的5大真相](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
+- [关于台湾的5大真相](https://s3.us-east-1.amazonaws.com/zhifan/zx.html)
 
-- [江泽民留下的黑金帝国！闷声30年发了多大财？](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
+- [江泽民留下的黑金帝国！闷声30年发了多大财？](https://s3.us-east-1.amazonaws.com/zhifan/zx.html)
 
-- [中国第一家族邓小平的后人有多富？](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
+- [中国第一家族邓小平的后人有多富？](https://s3.us-east-1.amazonaws.com/zhifan/zx.html)
 
-- [历史真相系列纪录片《九评》](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
+- [历史真相系列纪录片《九评》](https://s3.us-east-1.amazonaws.com/zhifan/zx.html)
 
-- [章天亮博士谈另类避疫方法](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
+- [章天亮博士谈另类避疫方法](https://s3.us-east-1.amazonaws.com/zhifan/zx.html)
 
-- [“三阿哥”的戏剧人生](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
+- [“三阿哥”的戏剧人生](https://s3.us-east-1.amazonaws.com/zhifan/zx.html)
 
-- [北宋预言《梅花诗》](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
+- [北宋预言《梅花诗》](https://s3.us-east-1.amazonaws.com/zhifan/zx.html)
 
 
 ***
@@ -90,6 +90,8 @@
 |-------------------|--------------------------------------|
 | 动态网           | [https://s3.us-east-1.amazonaws.com/zhifan/dtw.html](https://s3.us-east-1.amazonaws.com/zhifan/dtw.html)  |
 | YouTube/网站导航 | [https://s3.us-east-1.amazonaws.com/zhifan/ytb.html](https://s3.us-east-1.amazonaws.com/zhifan/ytb.html)      |
+| 提供每日即时新闻、评论、视频| [https://github.com/uuu3/u/blob/master/u.md](https://github.com/uuu3/u/blob/master/u.md)      |
+| 提供每日即时新闻、评论、视频| [https://jgithub.xyz/uuu3/u/blob/master/u.md](https://jgithub.xyz/uuu3/u/blob/master/u.md)      |
 
 
 ***
